@@ -1,0 +1,3395 @@
+Design Reference Syntax
+The following HTML code is provided as design reference only to show the UI structure, styling, and layout. Please use this as inspiration for the visual design and component structure, but implement the functionality using the appropriate language and framework for the target repository (e.g., React, Vue, Swift, Kotlin, etc.). Adapt the design patterns and styling approach to match the project's conventions.
+
+Screen 1 - Design Syntax:
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Patentability Report</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#135bec",
+            "background-light": "#f6f6f8",
+            "background-dark": "#101622",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden pb-20">
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 justify-between backdrop-blur-sm">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-zinc-800 dark:text-white">arrow_back</span>
+</div>
+<h2 class="text-zinc-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Patentability Report</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-zinc-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+<h1 class="text-zinc-800 dark:text-white tracking-light text-[32px] font-bold leading-tight px-4 text-left pb-3 pt-6">Invention: AI-Powered Recipe Generator</h1>
+<div class="flex flex-col gap-3 p-4 bg-zinc-100/50 dark:bg-white/5 rounded-xl mx-4 my-2 border border-zinc-200 dark:border-white/10">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">Patentability Score</p>
+<p class="text-green-500 text-lg font-bold leading-normal">75%</p>
+</div>
+<div class="rounded-full bg-zinc-200 dark:bg-zinc-700">
+<div class="h-2 rounded-full bg-green-500" style="width: 75%;"></div>
+</div>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal">High potential with moderate overlap in prior art.</p>
+</div>
+<div class="flex flex-col p-4 gap-3">
+<details class="flex flex-col rounded-lg border border-zinc-200 dark:border-white/10 bg-background-light dark:bg-background-dark px-[15px] py-[7px] group" open="">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">Prior Art Analysis</p>
+<span class="material-symbols-outlined text-zinc-800 dark:text-white group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex gap-4 bg-transparent py-3 justify-between items-center border-t border-zinc-200 dark:border-white/10">
+<div class="flex items-start gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">Method for Dynamic Content Generation</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal mt-1">AI summary: This patent covers a similar method for generating content but focuses on news articles rather than recipes.</p>
+<p class="text-zinc-500 dark:text-zinc-500 text-sm font-normal leading-normal mt-1">Patent No: US 9,123,456 B2</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-500 hidden sm:block">chevron_right</span>
+</div>
+<div class="flex gap-4 bg-transparent py-3 justify-between items-center border-t border-zinc-200 dark:border-white/10">
+<div class="flex items-start gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-12">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">System for Contextual Food Recommendations</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal mt-1">AI summary: Describes a system that recommends food items based on user preferences, but does not generate new recipes.</p>
+<p class="text-zinc-500 dark:text-zinc-500 text-sm font-normal leading-normal mt-1">Patent No: US 10,987,654 B1</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-500 hidden sm:block">chevron_right</span>
+</div>
+</div>
+</details>
+<details class="flex flex-col rounded-lg border border-zinc-200 dark:border-white/10 bg-background-light dark:bg-background-dark px-[15px] py-[7px] group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">Strategic Recommendations</p>
+<span class="material-symbols-outlined text-zinc-800 dark:text-white group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<ul class="text-zinc-600 dark:text-zinc-400 text-sm font-normal leading-normal pb-2 pt-2 list-disc pl-5 space-y-2">
+<li>Emphasize the novelty of combining dietary constraints with cuisine style fusion in the claims.</li>
+<li>Detail the specific machine learning model architecture used for generating ingredient lists to differentiate from broader systems.</li>
+<li>Consider adding a claim related to the user interface for recipe modification and feedback.</li>
+</ul>
+</details>
+<details class="flex flex-col rounded-lg border border-zinc-200 dark:border-white/10 bg-background-light dark:bg-background-dark px-[15px] py-[7px] group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">Potential Obstacles</p>
+<span class="material-symbols-outlined text-zinc-800 dark:text-white group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex items-start gap-3 p-3 rounded-lg bg-amber-500/10">
+<span class="material-symbols-outlined text-amber-500 mt-1">warning</span>
+<div class="flex flex-col">
+<p class="text-amber-600 dark:text-amber-400 text-sm font-semibold">Risk of Obviousness</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm">The combination of known AI content generation with existing recipe databases could be challenged under 35 U.S.C. § 103.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-3 rounded-lg bg-red-500/10">
+<span class="material-symbols-outlined text-red-500 mt-1">gavel</span>
+<div class="flex flex-col">
+<p class="text-red-600 dark:text-red-400 text-sm font-semibold">Novelty Issues</p>
+<p class="text-zinc-600 dark:text-zinc-400 text-sm">Patent US 9,123,456 B2 presents a significant overlap in the core generation methodology that needs careful differentiation.</p>
+</div>
+</div>
+</div>
+</details>
+<details class="flex flex-col rounded-lg border border-zinc-200 dark:border-white/10 bg-background-light dark:bg-background-dark px-[15px] py-[7px] group">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-2">
+<p class="text-zinc-800 dark:text-white text-base font-medium leading-normal">Competitive Landscape</p>
+<span class="material-symbols-outlined text-zinc-800 dark:text-white group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="flex flex-col gap-4 py-3">
+<div class="space-y-3">
+<div class="flex items-center gap-2">
+<p class="text-sm font-medium text-zinc-600 dark:text-zinc-400 w-28 shrink-0">GourmetAI Inc.</p>
+<div class="w-full bg-zinc-200 dark:bg-zinc-700 rounded-full h-2.5">
+<div class="bg-primary h-2.5 rounded-full" style="width: 85%"></div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<p class="text-sm font-medium text-zinc-600 dark:text-zinc-400 w-28 shrink-0">ChefTech</p>
+<div class="w-full bg-zinc-200 dark:bg-zinc-700 rounded-full h-2.5">
+<div class="bg-primary h-2.5 rounded-full" style="width: 60%"></div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<p class="text-sm font-medium text-zinc-600 dark:text-zinc-400 w-28 shrink-0">Flavorly</p>
+<div class="w-full bg-zinc-200 dark:bg-zinc-700 rounded-full h-2.5">
+<div class="bg-primary h-2.5 rounded-full" style="width: 45%"></div>
+</div>
+</div>
+</div>
+<p class="text-zinc-600 dark:text-zinc-400 text-xs">Analysis shows a moderately competitive space with GourmetAI Inc. holding the most relevant patents in AI-driven culinary arts.</p>
+</div>
+</details>
+</div>
+<div class="h-16"></div>
+<div class="fixed bottom-0 left-0 right-0 z-20 flex justify-around border-t border-zinc-200 bg-background-light/80 p-2 backdrop-blur-sm dark:border-white/10 dark:bg-background-dark/80">
+<a class="flex flex-1 cursor-pointer flex-col items-center justify-center gap-1 rounded-lg py-2 text-zinc-600 transition-colors duration-200 ease-in-out hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs font-medium">Dashboard</span>
+</a>
+<a class="flex flex-1 cursor-pointer flex-col items-center justify-center gap-1 rounded-lg bg-primary/10 py-2 text-primary transition-colors duration-200 ease-in-out hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<span class="text-xs font-bold">New Idea</span>
+</a>
+<a class="flex flex-1 cursor-pointer flex-col items-center justify-center gap-1 rounded-lg py-2 text-zinc-600 transition-colors duration-200 ease-in-out hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">folder</span>
+<span class="text-xs font-medium">Applications</span>
+</a>
+<a class="flex flex-1 cursor-pointer flex-col items-center justify-center gap-1 rounded-lg py-2 text-zinc-600 transition-colors duration-200 ease-in-out hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</div>
+</div>
+
+</body></html>
+Screen 2 - Design Syntax:
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Patent Assistant Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#00C49A",
+            "background-dark": "#0D1117",
+            "surface-dark": "#161B22",
+            "text-primary-dark": "#E6EDF3",
+            "text-secondary-dark": "#7D8590",
+            "border-dark": "rgba(240, 246, 252, 0.1)"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col p-4">
+<div class="flex-shrink-0 pt-8 @container">
+<div class="flex justify-center mb-6">
+<div class="text-primary" data-icon="ShieldLock" data-size="40px" data-weight="regular">
+<span class="material-symbols-outlined" style="font-size: 40px;">
+          verified_user
+        </span>
+</div>
+</div>
+<div class="@[480px]:px-4 @[480px]:py-3">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden min-h-48" data-alt="An abstract graphic representing innovation, with interconnected nodes and glowing lines." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCOCy-Ml9_VqyPpOUS_JXmw3fkfNfZ4yy8pYj2aEQRDqGRCCswc1uROeIeFpWfMNdKE2C4v2rhBxjtFj33ieo0ld-PI66cHMR52FHafScQ5rKwW7J8pBIbKIJ-twr7vEdRN0GW-21imRNA1-dxjzYB8qz37u5HOFYO0tPWhf09UMb4LisDeU7Bp2_ngiyLpCrFGSOYcdzWPvIfIqBWJCm0bsUEh7hmGsLLDax9WWhAE2LskFOl0rMj4fjqvrnHmFoS7KkD8sbyxg4w"); background-color: transparent; mix-blend-mode: screen; mask-image: linear-gradient(to bottom, black 50%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%);'></div>
+</div>
+</div>
+<div class="flex-grow flex flex-col justify-center px-2">
+<h1 class="text-text-primary-dark text-[32px] font-bold leading-tight px-4 text-center pb-3 pt-2">Welcome to AI Patent Assistant</h1>
+<p class="text-text-secondary-dark text-base font-normal leading-normal pb-3 pt-1 px-4 text-center">From brilliant idea to filed patent, all in one place.</p>
+</div>
+<div class="flex-shrink-0">
+<div class="grid grid-cols-3 gap-3 p-4">
+<div class="flex flex-col flex-1 gap-3 rounded-xl border border-border-dark bg-surface-dark p-4 items-center text-center">
+<div class="text-primary" data-icon="Lightbulb" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined" style="font-size: 28px;">tips_and_updates</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-primary-dark text-sm font-bold leading-tight">Analyze Idea</h2>
+</div>
+</div>
+<div class="flex flex-col flex-1 gap-3 rounded-xl border border-border-dark bg-surface-dark p-4 items-center text-center">
+<div class="text-primary" data-icon="FileDoc" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined" style="font-size: 28px;">draft</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-primary-dark text-sm font-bold leading-tight">Generate Filings</h2>
+</div>
+</div>
+<div class="flex flex-col flex-1 gap-3 rounded-xl border border-border-dark bg-surface-dark p-4 items-center text-center">
+<div class="text-primary" data-icon="ChartLine" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined" style="font-size: 28px;">monitoring</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-primary-dark text-sm font-bold leading-tight">Track Progress</h2>
+</div>
+</div>
+</div>
+</div>
+<div class="flex-shrink-0 pb-4 pt-2">
+<div class="flex px-4 py-3 justify-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 flex-1 bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Get Started</span>
+</button>
+</div>
+<div class="flex justify-center px-4">
+<a class="text-text-secondary-dark text-sm font-normal" href="#">Already have an account? <span class="font-bold text-text-primary-dark">Sign In</span></a>
+</div>
+</div>
+</div>
+
+</body></html>
+Screen 3 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Subscription</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+              "card-light": "#ffffff",
+              "card-dark": "#192233",
+              "text-primary-light": "#1D2939",
+              "text-primary-dark": "#ffffff",
+              "text-secondary-light": "#667085",
+              "text-secondary-dark": "#92a4c9",
+              "accent": "#FFC107",
+              "border-light": "#E1E8F0",
+              "border-dark": "#324467",
+              "button-secondary-light": "#F5F7FA",
+              "button-secondary-dark": "#232f48"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 backdrop-blur-sm">
+<button class="text-text-primary-light dark:text-text-primary-dark flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">My Subscription</h1>
+<div class="size-10 shrink-0"></div> <!-- Spacer for centering title -->
+</header>
+<main class="flex-1 p-4 pb-8">
+<div class="flex flex-col gap-8">
+<!-- Current Plan Card -->
+<section class="flex flex-col items-stretch justify-start rounded-xl bg-card-light dark:bg-card-dark shadow-sm">
+<div class="p-5 border-b border-border-light dark:border-border-dark">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium leading-normal">YOUR CURRENT PLAN</p>
+<div class="flex items-center justify-between gap-4 mt-1">
+<p class="text-text-primary-light dark:text-text-primary-dark text-2xl font-bold leading-tight tracking-[-0.015em]">Innovator Pro</p>
+<span class="inline-flex items-center justify-center rounded-full bg-accent/20 px-3 py-1 text-sm font-bold text-accent">PRO</span>
+</div>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal mt-2">$49.99 billed monthly</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal">Renews on Oct 25, 2024</p>
+</div>
+<!-- Feature List -->
+<div class="p-5">
+<div class="space-y-3">
+<label class="flex gap-x-3 items-center">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-normal leading-normal flex-1">AI-Powered Prior Art Search</p>
+</label>
+<label class="flex gap-x-3 items-center">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-normal leading-normal flex-1">5 Patent Drafts/Month</p>
+</label>
+<label class="flex gap-x-3 items-center">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<p class="text-text-primary-light dark:text-text-primary-dark text-base font-normal leading-normal flex-1">Filing Process Guidance</p>
+</label>
+<label class="flex gap-x-3 items-center opacity-50">
+<span class="material-symbols-outlined text-text-secondary-light dark:text-text-secondary-dark text-xl">cancel</span>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal flex-1">Dedicated Account Manager</p>
+</label>
+</div>
+</div>
+</section>
+<!-- ButtonGroup -->
+<div class="flex flex-col gap-3 items-stretch">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Upgrade My Plan</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-button-secondary-light dark:bg-button-secondary-dark text-text-primary-light dark:text-text-primary-dark text-base font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Change Billing Cycle</span>
+</button>
+</div>
+<!-- Alternative Plans Section -->
+<section>
+<h3 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight tracking-[-0.015em] pb-3">Explore Other Plans</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Solo Inventor Plan Card -->
+<div class="flex flex-col rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4">
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-medium">Solo Inventor</p>
+<p class="text-text-primary-light dark:text-text-primary-dark text-xl font-bold mt-1">$19.99<span class="text-base font-normal text-text-secondary-light dark:text-text-secondary-dark"> / month</span></p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm mt-2 flex-1">Ideal for individual creators getting started.</p>
+<button class="mt-4 text-primary font-bold text-sm text-left">Learn More</button>
+</div>
+<!-- Enterprise Plan Card -->
+<div class="flex flex-col rounded-xl border-2 border-primary bg-primary/10 p-4">
+<p class="text-primary text-sm font-medium">Enterprise</p>
+<p class="text-text-primary-light dark:text-text-primary-dark text-xl font-bold mt-1">Let's Talk</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm mt-2 flex-1">Custom solutions for teams and businesses.</p>
+<button class="mt-4 text-primary font-bold text-sm text-left">Contact Sales</button>
+</div>
+</div>
+</section>
+<!-- Footer Links -->
+<footer class="text-center mt-4">
+<div class="flex flex-col items-center gap-4">
+<a class="text-text-secondary-light dark:text-text-secondary-dark hover:text-primary dark:hover:text-primary font-medium text-sm" href="#">Need to cancel your subscription?</a>
+<div class="flex items-center gap-4 text-sm text-text-secondary-light dark:text-text-secondary-dark">
+<a class="hover:underline" href="#">Billing History</a>
+<span>•</span>
+<a class="hover:underline" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</div>
+</main>
+</div>
+</body></html>
+Screen 4 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Language &amp; Theme Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0A74DA",
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#121212",
+                        "text-light": "#1C1C1E",
+                        "text-dark": "#EAEAEA",
+                        "component-light": "#FFFFFF",
+                        "component-dark": "#1C1C1E",
+                        "component-hover-light": "#F0F0F0",
+                        "component-hover-dark": "#2a2a2e",
+                        "secondary-text-light": "#6c757d",
+                        "secondary-text-dark": "#adb5bd",
+                        "border-light": "#dee2e6",
+                        "border-dark": "#343a40"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<div class="flex items-center bg-component-light dark:bg-component-dark p-4 border-b border-border-light dark:border-border-dark sticky top-0 z-10">
+<div class="flex size-10 shrink-0 items-center justify-center text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h1 class="flex-1 text-lg font-bold text-text-light dark:text-text-dark text-center pr-10">Language &amp; Theme</h1>
+</div>
+<main class="flex-1 p-4 space-y-8">
+<!-- Language Section -->
+<div>
+<h2 class="text-sm font-medium text-secondary-text-light dark:text-secondary-text-dark px-4 pb-2">LANGUAGE</h2>
+<div class="bg-component-light dark:bg-component-dark rounded-lg overflow-hidden">
+<div class="flex cursor-pointer items-center gap-4 p-4 min-h-14 justify-between hover:bg-component-hover-light dark:hover:bg-component-hover-dark transition-colors">
+<div class="flex items-center gap-4">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">language</span>
+</div>
+<p class="text-base font-normal leading-normal text-text-light dark:text-text-dark flex-1 truncate">English (United States)</p>
+</div>
+<div class="shrink-0 text-secondary-text-light dark:text-secondary-text-dark">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Appearance Section -->
+<div>
+<h2 class="text-sm font-medium text-secondary-text-light dark:text-secondary-text-dark px-4 pb-2">APPEARANCE</h2>
+<div class="grid grid-cols-3 gap-4">
+<!-- Light Theme Option -->
+<label class="relative cursor-pointer">
+<input class="peer sr-only" name="theme-selector" type="radio" value="Light"/>
+<div class="overflow-hidden rounded-lg border-2 border-border-light dark:border-border-dark peer-checked:border-primary ring-2 ring-transparent peer-checked:ring-primary/30 transition-all">
+<div class="h-24 bg-background-light border-b border-border-light p-2">
+<div class="w-full h-3 rounded-full bg-slate-200 mb-2"></div>
+<div class="w-3/4 h-3 rounded-full bg-slate-200"></div>
+</div>
+<div class="p-2 text-center bg-component-light">
+<p class="text-sm font-medium text-text-light">Light</p>
+</div>
+</div>
+</label>
+<!-- Dark Theme Option -->
+<label class="relative cursor-pointer">
+<input checked="" class="peer sr-only" name="theme-selector" type="radio" value="Dark"/>
+<div class="overflow-hidden rounded-lg border-2 border-border-light dark:border-border-dark peer-checked:border-primary ring-2 ring-transparent peer-checked:ring-primary/30 transition-all">
+<div class="h-24 bg-background-dark border-b border-border-dark p-2">
+<div class="w-full h-3 rounded-full bg-gray-700 mb-2"></div>
+<div class="w-3/4 h-3 rounded-full bg-gray-700"></div>
+</div>
+<div class="p-2 text-center bg-component-dark">
+<p class="text-sm font-medium text-text-dark">Dark</p>
+</div>
+</div>
+</label>
+<!-- System Theme Option -->
+<label class="relative cursor-pointer">
+<input class="peer sr-only" name="theme-selector" type="radio" value="System"/>
+<div class="overflow-hidden rounded-lg border-2 border-border-light dark:border-border-dark peer-checked:border-primary ring-2 ring-transparent peer-checked:ring-primary/30 transition-all">
+<div class="h-24 bg-gradient-to-br from-background-light from-50% to-background-dark to-50% border-b border-border-light dark:border-border-dark p-2">
+<div class="w-full h-3 rounded-full bg-slate-200/50 dark:bg-gray-700/50 mb-2"></div>
+<div class="w-3/4 h-3 rounded-full bg-slate-200/50 dark:bg-gray-700/50"></div>
+</div>
+<div class="p-2 text-center bg-component-light dark:bg-component-dark">
+<p class="text-sm font-medium text-text-light dark:text-text-dark">System</p>
+</div>
+</div>
+</label>
+</div>
+</div>
+</main>
+</div>
+</body></html>
+Screen 5 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings - AI Patent Assistant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#135bec",
+            "background-light": "#f6f6f8",
+            "background-dark": "#101622",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<main class="flex-1 pb-16">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 justify-between backdrop-blur-sm">
+<div class="flex size-12 shrink-0 items-center text-gray-800 dark:text-white">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h1 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Settings</h1>
+<div class="flex size-12 shrink-0 items-center"></div> <!-- Spacer for centering title -->
+</div>
+<!-- Profile Section -->
+<div class="p-4">
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800/20 px-4 min-h-[72px] py-3 justify-between rounded-xl shadow-sm">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="User's profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBCPLez8yzfz8uV7SGkb8hUCps-sW2XvzDxki0FlG6SoKNEzFemOl3lNeBg-UdPeAhGUigt6sXrz3bNEefiqpeZ9Ysfkb-oyy_G9f2oQxyISn1FJYA6IF43h_-Hs_Y1Iw4ddClh73K3lpP6aXQa0CJQ0GC51ER7AAJwuXHd4HUm0P3PZgM5-n6zBFvVP501pCgz5UXOfe8np41WnDhRuVM4U39gheJ5gl0f4FjkOT8AopIK68bD0zIgJdvmaWdhLDLB5qEyGqcOU4c");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Alex Hartman</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">alex.hartman@patentflow.ai</p>
+</div>
+</div>
+<div class="shrink-0 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Preferences Section -->
+<h2 class="text-gray-500 dark:text-gray-400 text-sm font-semibold uppercase tracking-wider px-4 pb-2 pt-4">Preferences</h2>
+<div class="px-4">
+<div class="bg-white dark:bg-gray-800/20 rounded-xl overflow-hidden shadow-sm">
+<!-- Notifications -->
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between border-b border-gray-200 dark:border-gray-700/50">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Notifications</p>
+</div>
+<div class="shrink-0 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+<!-- Appearance -->
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between border-b border-gray-200 dark:border-gray-700/50">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">dark_mode</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Appearance</p>
+</div>
+<div class="shrink-0 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+<!-- Language -->
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">language</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Language</p>
+</div>
+<div class="shrink-0 flex items-center gap-2 text-gray-400 dark:text-gray-500">
+<span class="text-sm">English</span>
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Subscription & Billing Section -->
+<h2 class="text-gray-500 dark:text-gray-400 text-sm font-semibold uppercase tracking-wider px-4 pb-2 pt-6">Subscription &amp; Billing</h2>
+<div class="px-4">
+<div class="bg-white dark:bg-gray-800/20 rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Manage Subscription</p>
+</div>
+<div class="shrink-0 flex items-center gap-2 text-gray-400 dark:text-gray-500">
+<span class="text-sm bg-primary/10 text-primary font-medium py-1 px-2.5 rounded-full">Pro Plan</span>
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Security & Privacy Section -->
+<h2 class="text-gray-500 dark:text-gray-400 text-sm font-semibold uppercase tracking-wider px-4 pb-2 pt-6">Security &amp; Privacy</h2>
+<div class="px-4">
+<div class="bg-white dark:bg-gray-800/20 rounded-xl overflow-hidden shadow-sm">
+<!-- Change Password -->
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between border-b border-gray-200 dark:border-gray-700/50">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">password</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Change Password</p>
+</div>
+<div class="shrink-0 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+<!-- Biometrics -->
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between border-b border-gray-200 dark:border-gray-700/50">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">fingerprint</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Enable Biometrics</p>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white transition-transform"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<!-- Privacy Policy -->
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">privacy_tip</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Privacy Policy</p>
+</div>
+<div class="shrink-0 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Support & Legal Section -->
+<h2 class="text-gray-500 dark:text-gray-400 text-sm font-semibold uppercase tracking-wider px-4 pb-2 pt-6">Support &amp; Legal</h2>
+<div class="px-4">
+<div class="bg-white dark:bg-gray-800/20 rounded-xl overflow-hidden shadow-sm">
+<!-- Help Center -->
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between border-b border-gray-200 dark:border-gray-700/50">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">help_center</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Help Center</p>
+</div>
+<div class="shrink-0 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+<!-- Terms of Service -->
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between border-b border-gray-200 dark:border-gray-700/50">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Terms of Service</p>
+</div>
+<div class="shrink-0 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+<!-- About -->
+<div class="flex items-center gap-4 px-4 min-h-14 py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">info</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">About This App</p>
+</div>
+<div class="shrink-0 flex items-center gap-2 text-gray-400 dark:text-gray-500">
+<span class="text-sm">v1.0.0</span>
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Log Out Button -->
+<div class="px-4 pt-8">
+<button class="w-full flex items-center justify-center gap-2 rounded-xl bg-red-500/10 dark:bg-red-500/20 text-red-600 dark:text-red-400 h-12 text-base font-medium transition-colors hover:bg-red-500/20 dark:hover:bg-red-500/30">
+<span class="material-symbols-outlined">logout</span>
+<span>Log Out</span>
+</button>
+</div>
+</main>
+</div>
+</body></html>
+Screen 6 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Forgot Password - AI Patent Assistant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0A3D62",
+              "background-light": "#F8F9FA",
+              "background-dark": "#101622",
+              "neutral-gray": "#8D99AE"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col items-center justify-center p-4">
+<div class="w-full max-w-md">
+<!-- App Logo (Placeholder) -->
+<div class="flex items-center justify-center mb-8">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-3xl">lightbulb</span>
+</div>
+</div>
+<!-- Headline Text -->
+<h1 class="text-slate-900 dark:text-white text-center text-3xl font-bold leading-tight tracking-tight mb-2">Forgot Your Password?</h1>
+<!-- Body Text -->
+<p class="text-neutral-gray text-center text-base font-normal leading-normal mb-8">No worries! Enter your registered email below to receive password reset instructions.</p>
+<!-- Text Field -->
+<div class="flex w-full flex-col gap-4 mb-6">
+<label class="flex flex-col w-full">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-medium leading-normal pb-2">Email Address</p>
+<div class="group flex w-full flex-1 items-stretch rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-background-dark focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/20">
+<div class="text-slate-400 dark:text-slate-500 flex items-center justify-center pl-4 pr-2">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden bg-transparent text-slate-900 dark:text-white focus:outline-0 focus:ring-0 h-12 placeholder:text-slate-400 dark:placeholder:text-slate-500 p-3 text-base font-normal leading-normal" placeholder="you@example.com" value=""/>
+</div>
+</label>
+</div>
+<!-- Single Button -->
+<div class="flex w-full mb-6">
+<button class="flex min-w-[84px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 flex-1 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Send Reset Link</span>
+</button>
+</div>
+<!-- Secondary Link -->
+<div class="flex items-center justify-center text-center">
+<a class="text-sm font-medium text-neutral-gray hover:text-primary dark:hover:text-primary/80 transition-colors" href="#">
+                    Remember your password? <span class="font-bold">Sign In</span>
+</a>
+</div>
+</div>
+</div>
+</body></html>
+Screen 7 - Design Syntax:
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Choose Your Plan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#135bec",
+            "background-light": "#f6f6f8",
+            "background-dark": "#101622",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body>
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark font-display" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="pb-24">
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Choose Your Plan</h2>
+</div>
+<h1 class="text-slate-900 dark:text-white tracking-tight text-[32px] font-bold leading-tight px-4 text-center pb-3 pt-6">Find the Right Plan for You</h1>
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-slate-200 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-slate-900 has-[:checked]:dark:text-white text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">
+<span class="truncate">Monthly</span>
+<input class="invisible w-0" name="billing-cycle" type="radio" value="Monthly"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-slate-900 has-[:checked]:dark:text-white text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">
+<span class="truncate">Yearly</span>
+<input checked="" class="invisible w-0" name="billing-cycle" type="radio" value="Yearly"/>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-4 px-4 py-3 @md:grid-cols-2 @4xl:grid-cols-4">
+<div class="flex flex-1 flex-col gap-4 rounded-xl border border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+<div class="flex flex-col gap-2">
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Free Tier</h3>
+<p class="flex items-baseline gap-1 text-slate-900 dark:text-white">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$0</span>
+</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">For initial idea validation.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Start for Free</span>
+</button>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex gap-3 text-sm font-normal leading-normal text-slate-700 dark:text-slate-300 items-center">
+<span class="material-symbols-outlined text-lg text-primary">check</span> Initial Patentability Assessment
+          </div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-4 rounded-xl border border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+<div class="flex flex-col gap-2">
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Premium Analysis Tier</h3>
+<p class="flex items-baseline gap-1 text-slate-900 dark:text-white">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$25-$100</span>
+</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">For inventors needing a deep dive.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Choose Premium</span>
+</button>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex gap-3 text-sm font-normal leading-normal text-slate-700 dark:text-slate-300 items-center">
+<span class="material-symbols-outlined text-lg text-primary">check</span> Comprehensive Patentability Report
+          </div>
+</div>
+</div>
+<div class="relative flex flex-1 flex-col gap-4 rounded-xl border-2 border-solid border-primary bg-primary/5 dark:bg-primary/10 p-6">
+<p class="absolute -top-3.5 left-1/2 -translate-x-1/2 text-white text-xs font-medium leading-normal tracking-[0.015em] rounded-full bg-primary px-3 py-1 text-center">Most Popular</p>
+<div class="flex flex-col gap-2">
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Document Generation Tier</h3>
+<p class="flex items-baseline gap-1 text-slate-900 dark:text-white">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$250</span>
+</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">For those ready to draft their application.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Get Started</span>
+</button>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex gap-3 text-sm font-normal leading-normal text-slate-700 dark:text-slate-300 items-center">
+<span class="material-symbols-outlined text-lg text-primary">check</span> Professional Patent Application Drafting
+          </div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-4 rounded-xl border border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+<div class="flex flex-col gap-2">
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Enterprise/API Tier</h3>
+<span class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Custom Pricing</span>
+<p class="text-sm text-slate-500 dark:text-slate-400">For law firms and large R&amp;D teams.</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Contact Sales</span>
+</button>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex gap-3 text-sm font-normal leading-normal text-slate-700 dark:text-slate-300 items-center">
+<span class="material-symbols-outlined text-lg text-primary">check</span> Full USPTO API integration
+          </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-slate-700 dark:text-slate-300 items-center">
+<span class="material-symbols-outlined text-lg text-primary">check</span> Real-time tracking
+          </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-slate-700 dark:text-slate-300 items-center">
+<span class="material-symbols-outlined text-lg text-primary">check</span> Collaboration features
+          </div>
+</div>
+</div>
+</div>
+<div class="flex px-4 py-3">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 flex-1 bg-transparent text-primary text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Compare all features</span>
+</button>
+</div>
+<div class="w-full max-w-3xl mx-auto px-4 py-8 space-y-6">
+<h2 class="text-2xl font-bold text-center text-slate-900 dark:text-white">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<details class="group rounded-lg bg-slate-100 dark:bg-slate-900 p-4" open="">
+<summary class="flex cursor-pointer items-center justify-between font-medium text-slate-900 dark:text-white">
+            What's the cancellation policy?
+            <span class="material-symbols-outlined transition group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-slate-600 dark:text-slate-300">
+            You can cancel your subscription at any time from your account settings. Your plan will remain active until the end of the current billing period, and you won't be charged again.
+          </p>
+</details>
+<details class="group rounded-lg bg-slate-100 dark:bg-slate-900 p-4">
+<summary class="flex cursor-pointer items-center justify-between font-medium text-slate-900 dark:text-white">
+            Can I change my plan later?
+            <span class="material-symbols-outlined transition group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-slate-600 dark:text-slate-300">
+            Yes, you can upgrade or downgrade your plan at any time. Upgrades are applied immediately, while downgrades take effect at the start of your next billing cycle.
+          </p>
+</details>
+<details class="group rounded-lg bg-slate-100 dark:bg-slate-900 p-4">
+<summary class="flex cursor-pointer items-center justify-between font-medium text-slate-900 dark:text-white">
+            Is my payment information secure?
+            <span class="material-symbols-outlined transition group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-slate-600 dark:text-slate-300">
+            Absolutely. We use industry-leading payment processors to handle all transactions. Your payment information is encrypted and never stored on our servers.
+          </p>
+</details>
+</div>
+</div>
+</div>
+<nav class="fixed bottom-0 left-0 right-0 h-20 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 flex items-center justify-around">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 gap-1" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 gap-1" href="#">
+<span class="material-symbols-outlined">lightbulb</span>
+<span class="text-xs">New Idea</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 gap-1" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-xs">Applications</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary gap-1" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>
+Screen 8 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edit Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopAppBar -->
+<div class="flex items-center p-4 pb-2 justify-between bg-background-light dark:bg-background-dark sticky top-0 z-10 border-b border-gray-200 dark:border-gray-800">
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-gray-800 dark:text-white">arrow_back</span>
+</div>
+<h2 class="text-gray-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Edit Profile</h2>
+<div class="size-10 shrink-0"></div> <!-- Spacer for centering -->
+</div>
+<main class="flex-1 flex flex-col p-4">
+<!-- ProfileHeader -->
+<div class="flex w-full flex-col gap-4 items-center mb-8">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32" data-alt="User's profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC5OgpmM2zB7x23gTAwI-3wG2zzrMy5eENPYFDxc9pzXdIOAYX2gElw2GVSGlHLcswshZ0OFS1NWmrTzKITfnONZahlRY6839fSIUW3QQYSjvUlXgwsNcuUnsB6CnNYbP0HyxR7ppTarJ8C63qXIrmPbuuiBL0JKJFgGiM9h6cJs8npSIxXkrB60PYyHQPD9oGeqFA_E-RZ5lIAeE_3OPedxg_TX1576Dy3rYQyFADP-JR59vcbVI7dcn13rBxlraX571pPIt0-yh8");'></div>
+<button class="absolute bottom-0 right-0 flex items-center justify-center size-9 bg-primary text-white rounded-full border-2 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-base">edit</span>
+</button>
+</div>
+</div>
+<!-- Form Section -->
+<div class="flex flex-col gap-4">
+<!-- Full Name TextField -->
+<div class="flex max-w-full flex-wrap items-end gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-gray-600 dark:text-gray-300 text-sm font-medium leading-normal pb-2">Full Name</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800/50 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 px-4 text-base font-normal leading-normal" value="Alexia Laurent"/>
+</label>
+</div>
+<!-- Email Address TextField -->
+<div class="flex max-w-full flex-wrap items-end gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-gray-600 dark:text-gray-300 text-sm font-medium leading-normal pb-2">Email Address</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-500 dark:text-gray-400 focus:outline-0 focus:ring-0 border border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 px-4 text-base font-normal leading-normal" readonly="" value="alexia.laurent@innovatech.com"/>
+<p class="text-gray-500 dark:text-gray-400 text-xs mt-2">Contact support to change your email address.</p>
+</label>
+</div>
+<!-- Phone Number TextField -->
+<div class="flex max-w-full flex-wrap items-end gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-gray-600 dark:text-gray-300 text-sm font-medium leading-normal pb-2">Phone Number</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800/50 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 px-4 text-base font-normal leading-normal" placeholder="Enter your phone number" value=""/>
+</label>
+</div>
+<!-- Company/Organization TextField -->
+<div class="flex max-w-full flex-wrap items-end gap-4">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-gray-600 dark:text-gray-300 text-sm font-medium leading-normal pb-2">Company/Organization (Optional)</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800/50 focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-gray-500 px-4 text-base font-normal leading-normal" placeholder="Innovatech LLC" value=""/>
+</label>
+</div>
+<!-- Divider -->
+<hr class="border-gray-200 dark:border-gray-800 my-4"/>
+<!-- Password Management Section -->
+<div>
+<h3 class="text-gray-800 dark:text-white text-base font-semibold mb-2">Security</h3>
+<button class="flex w-full cursor-pointer items-center justify-between overflow-hidden rounded-lg h-12 px-4 bg-white dark:bg-gray-800/50 text-gray-800 dark:text-white text-base font-medium leading-normal border border-gray-300 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800">
+<span>Change Password</span>
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">arrow_forward_ios</span>
+</button>
+</div>
+</div>
+<div class="flex-grow"></div> <!-- Spacer to push button to the bottom -->
+<!-- CTA Button -->
+<div class="w-full mt-8">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] w-full">
+<span class="truncate">Save Changes</span>
+</button>
+</div>
+</main>
+</div>
+</body></html>
+Screen 9 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>USPTO Application Submission</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+            font-size: 24px; /* Default size */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center justify-between border-b border-gray-200/10 bg-background-light/80 p-4 pb-2 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex size-12 shrink-0 items-center justify-start text-gray-800 dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-tight text-gray-900 dark:text-white">USPTO Application Submission</h1>
+<div class="size-12 shrink-0"></div> <!-- Spacer -->
+</header>
+<main class="flex-1">
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-5">
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+<div class="h-2 w-2 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+<div class="h-2 w-2 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+</div>
+<!-- Accordion Sections -->
+<div class="flex flex-col gap-3 p-4">
+<details class="flex flex-col rounded-xl border border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-900/50 group" open="">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-4">
+<p class="text-base font-medium leading-normal text-gray-900 dark:text-white">1. Applicant Information</p>
+<div class="text-gray-600 transition-transform duration-200 group-open:rotate-180 dark:text-gray-400">
+<span class="material-symbols-outlined !text-[20px]">expand_more</span>
+</div>
+</summary>
+<div class="px-4 pb-4">
+<p class="text-sm font-normal leading-normal text-gray-500 dark:text-gray-400 pb-4">Please fill in the details for all inventors and applicants associated with this patent.</p>
+<!-- Form Content for Section 1 -->
+<div class="flex flex-col gap-4">
+<h3 class="text-lg font-bold leading-tight tracking-tight text-gray-900 dark:text-white">Inventor Details</h3>
+<label class="flex flex-col w-full">
+<p class="pb-2 text-base font-medium leading-normal text-gray-800 dark:text-gray-200">Full Name</p>
+<input class="form-input h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-gray-300 bg-gray-50 p-4 text-base font-normal leading-normal text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:placeholder:text-gray-500" placeholder="Enter inventor's full name" value=""/>
+</label>
+<label class="flex flex-col w-full">
+<p class="pb-2 text-base font-medium leading-normal text-gray-800 dark:text-gray-200">Address</p>
+<input class="form-input h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-gray-300 bg-gray-50 p-4 text-base font-normal leading-normal text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:placeholder:text-gray-500" placeholder="123 Patent Lane, Innovation City" value=""/>
+</label>
+<label class="flex flex-col w-full">
+<p class="pb-2 text-base font-medium leading-normal text-gray-800 dark:text-gray-200">Citizenship</p>
+<input class="form-input h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-gray-300 bg-gray-50 p-4 text-base font-normal leading-normal text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:placeholder:text-gray-500" placeholder="Country of citizenship" value=""/>
+</label>
+<button class="mt-2 self-start rounded-lg bg-primary/10 px-4 py-2 text-sm font-medium text-primary hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30" type="button">Add Another Inventor</button>
+</div>
+</div>
+</details>
+<details class="flex flex-col rounded-xl border border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-900/50 group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-4">
+<p class="text-base font-medium leading-normal text-gray-900 dark:text-white">2. Invention Details</p>
+<div class="text-gray-600 transition-transform duration-200 group-open:rotate-180 dark:text-gray-400">
+<span class="material-symbols-outlined !text-[20px]">expand_more</span>
+</div>
+</summary>
+<div class="px-4 pb-4">
+<p class="text-sm font-normal leading-normal text-gray-500 dark:text-gray-400 pb-4">Provide the core details about your invention for classification and filing.</p>
+<!-- Form Content for Section 2 -->
+<div class="flex flex-col gap-4">
+<label class="flex flex-col w-full">
+<p class="pb-2 text-base font-medium leading-normal text-gray-800 dark:text-gray-200">Title of Invention</p>
+<input class="form-input h-14 w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border border-gray-300 bg-gray-50 p-4 text-base font-normal leading-normal text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:placeholder:text-gray-500" placeholder="e.g., A Novel System for..." value=""/>
+</label>
+<label class="flex flex-col w-full">
+<p class="pb-2 text-base font-medium leading-normal text-gray-800 dark:text-gray-200">Application Type</p>
+<select class="form-select h-14 w-full min-w-0 flex-1 resize-none appearance-none overflow-hidden rounded-lg border border-gray-300 bg-gray-50 p-4 text-base font-normal leading-normal text-gray-900 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 dark:border-gray-600 dark:bg-gray-800 dark:text-white">
+<option>Non-provisional</option>
+<option>Provisional</option>
+</select>
+</label>
+<label class="flex flex-col w-full">
+<p class="pb-2 text-base font-medium leading-normal text-gray-800 dark:text-gray-200">Entity Status</p>
+<select class="form-select h-14 w-full min-w-0 flex-1 resize-none appearance-none overflow-hidden rounded-lg border border-gray-300 bg-gray-50 p-4 text-base font-normal leading-normal text-gray-900 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 dark:border-gray-600 dark:bg-gray-800 dark:text-white">
+<option>Small Entity</option>
+<option>Micro Entity</option>
+<option>Large Entity</option>
+</select>
+</label>
+</div>
+</div>
+</details>
+<details class="flex flex-col rounded-xl border border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-900/50 group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-4">
+<p class="text-base font-medium leading-normal text-gray-900 dark:text-white">3. Document Upload</p>
+<div class="text-gray-600 transition-transform duration-200 group-open:rotate-180 dark:text-gray-400">
+<span class="material-symbols-outlined !text-[20px]">expand_more</span>
+</div>
+</summary>
+<div class="px-4 pb-4">
+<p class="text-sm font-normal leading-normal text-gray-500 dark:text-gray-400 pb-4">Upload your generated patent documents, drawings, and other required forms.</p>
+<!-- File Upload Component -->
+<div class="flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-gray-300 bg-gray-50 p-8 text-center dark:border-gray-600 dark:bg-gray-800/50">
+<div class="mb-4 flex size-12 items-center justify-center rounded-full bg-primary/10 text-primary dark:bg-primary/20">
+<span class="material-symbols-outlined">upload_file</span>
+</div>
+<p class="text-base font-semibold text-gray-900 dark:text-white">Drag &amp; drop files here</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">or</p>
+<button class="mt-2 rounded-lg bg-white px-4 py-2 text-sm font-medium text-gray-700 ring-1 ring-inset ring-gray-300 hover:bg-gray-50 dark:bg-gray-700 dark:text-gray-200 dark:ring-gray-600 dark:hover:bg-gray-600" type="button">Browse Files</button>
+</div>
+<!-- Uploaded Files List -->
+<div class="mt-4 space-y-3">
+<div class="flex items-center justify-between rounded-lg border border-gray-200 bg-gray-50 p-3 dark:border-gray-700 dark:bg-gray-800">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">patent_specification.pdf</p>
+</div>
+<button class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200">
+<span class="material-symbols-outlined !text-xl">close</span>
+</button>
+</div>
+<div class="flex items-center justify-between rounded-lg border border-gray-200 bg-gray-50 p-3 dark:border-gray-700 dark:bg-gray-800">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+<p class="text-sm font-medium text-gray-800 dark:text-gray-200">drawings_figure1.pdf</p>
+</div>
+<button class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200">
+<span class="material-symbols-outlined !text-xl">close</span>
+</button>
+</div>
+</div>
+</div>
+</details>
+<details class="flex flex-col rounded-xl border border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-900/50 group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-4">
+<p class="text-base font-medium leading-normal text-gray-900 dark:text-white">4. Review &amp; Submit</p>
+<div class="text-gray-600 transition-transform duration-200 group-open:rotate-180 dark:text-gray-400">
+<span class="material-symbols-outlined !text-[20px]">expand_more</span>
+</div>
+</summary>
+<div class="px-4 pb-4">
+<p class="text-sm font-normal leading-normal text-gray-500 dark:text-gray-400 pb-4">Carefully review all information before final submission. This action is irreversible.</p>
+<!-- Review Summary -->
+<div class="space-y-4 rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+<div>
+<h4 class="font-semibold text-gray-800 dark:text-gray-200">Applicant Information</h4>
+<p class="text-sm text-gray-600 dark:text-gray-400">John Doe, 123 Patent Lane...</p>
+</div>
+<div>
+<h4 class="font-semibold text-gray-800 dark:text-gray-200">Invention Details</h4>
+<p class="text-sm text-gray-600 dark:text-gray-400">Title: A Novel System for..., Type: Non-provisional</p>
+</div>
+<div>
+<h4 class="font-semibold text-gray-800 dark:text-gray-200">Uploaded Documents</h4>
+<p class="text-sm text-gray-600 dark:text-gray-400">2 files uploaded</p>
+</div>
+</div>
+<!-- Declaration -->
+<div class="mt-6 flex items-start space-x-3">
+<input class="form-checkbox mt-1 h-5 w-5 rounded border-gray-300 bg-gray-100 text-primary focus:ring-2 focus:ring-primary dark:border-gray-600 dark:bg-gray-700 dark:ring-offset-gray-800" id="declaration" type="checkbox"/>
+<label class="text-sm text-gray-700 dark:text-gray-300" for="declaration">I declare that all information provided is true and correct to the best of my knowledge.</label>
+</div>
+</div>
+</details>
+</div>
+<!-- Floating CTA -->
+<div class="sticky bottom-0 mt-8 bg-gradient-to-t from-background-light to-transparent p-4 dark:from-background-dark">
+<button class="flex w-full items-center justify-center rounded-xl bg-primary py-4 text-base font-bold text-white shadow-lg shadow-primary/30 hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-50" type="button">
+                    Submit to USPTO
+                </button>
+</div>
+</main>
+</div>
+</body></html>
+Screen 10 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notification Preferences</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex h-14 items-center justify-between border-b border-white/10 bg-background-light/80 px-4 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="flex size-10 shrink-0 items-center justify-center text-slate-700 dark:text-white">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-slate-900 dark:text-white">Notification Preferences</h1>
+<div class="size-10 shrink-0"></div>
+</header>
+<main class="flex-1 pb-28">
+<div class="p-4">
+<!-- Section 1: Application Updates -->
+<section class="mb-6">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-0 pb-2 pt-4">Application Updates</h3>
+<div class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/50">
+<!-- List Item: Filing Confirmation -->
+<div class="flex items-center gap-4 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Filing Confirmation</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Receive a notification upon successful patent filing.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-800 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white transition-transform" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<hr class="border-slate-200 dark:border-slate-800 ml-20"/>
+<!-- List Item: Status Changes -->
+<div class="flex items-center gap-4 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">timeline</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Status Changes</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Get updates when your application is published or accepted.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-800 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white transition-transform" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<hr class="border-slate-200 dark:border-slate-800 ml-20"/>
+<!-- List Item: New Correspondence -->
+<div class="flex items-center gap-4 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">New Correspondence</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Be alerted when new documents are added to your file.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-800 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white transition-transform" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Deadlines & Reminders -->
+<section class="mb-6">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-0 pb-2 pt-4">Deadlines &amp; Reminders</h3>
+<div class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/50">
+<!-- List Item: Office Action Deadlines -->
+<div class="flex items-center gap-4 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Office Action Deadlines</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Never miss a deadline for office action responses.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-800 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white transition-transform" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<hr class="border-slate-200 dark:border-slate-800 ml-20"/>
+<!-- List Item: Fee Payment Reminders -->
+<div class="flex items-center gap-4 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Fee Payment Reminders</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Get reminders for upcoming maintenance fees.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-800 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white transition-transform" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Delivery Methods -->
+<section>
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-0 pb-2 pt-4">Delivery Methods</h3>
+<div class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/50">
+<!-- List Item: In-App Alerts -->
+<div class="flex items-center gap-4 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">In-App Alerts</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Receive push notifications directly on your device.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-800 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white transition-transform" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<hr class="border-slate-200 dark:border-slate-800 ml-20"/>
+<!-- List Item: Email Notifications -->
+<div class="flex items-center gap-4 px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined">alternate_email</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Email Notifications</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal line-clamp-2">Get summaries and alerts sent to your inbox.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-800 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white transition-transform" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Sticky Footer / Save Button -->
+<footer class="fixed bottom-0 left-0 right-0 z-10 bg-background-light/80 p-4 backdrop-blur-sm dark:bg-background-dark/80">
+<button class="w-full rounded-xl bg-primary py-3.5 text-base font-bold text-white shadow-lg shadow-primary/30 transition-colors hover:bg-primary/90 disabled:cursor-not-allowed disabled:bg-slate-300 dark:disabled:bg-slate-700 dark:disabled:text-slate-500">
+                Save Changes
+            </button>
+</footer>
+</div>
+</body></html>
+Screen 11 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Privacy Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-gray-200 dark:border-gray-800">
+<div class="flex size-12 shrink-0 items-center text-gray-800 dark:text-white">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h1 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Privacy Settings</h1>
+<div class="w-12"></div> <!-- Spacer for centering title -->
+</header>
+<main class="flex-grow pb-24">
+<!-- Informational Banner -->
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 py-3 min-h-14 justify-between border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center gap-4">
+<div class="text-gray-800 dark:text-white flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800/50 shrink-0 size-10">
+<span class="material-symbols-outlined text-2xl">gavel</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Review our full Privacy Policy</p>
+</div>
+<div class="shrink-0">
+<div class="text-gray-500 dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Data Usage & Sharing Section -->
+<section>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Data Usage &amp; Sharing</h2>
+<!-- Improve AI Models -->
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-gray-800 dark:text-white flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800/50 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">model_training</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Improve AI Models</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Allow anonymized patent data to be used for AI model training.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<!-- Usage Analytics -->
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-gray-800 dark:text-white flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800/50 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">analytics</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Usage Analytics</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Share usage analytics to help improve the app.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+</section>
+<div class="px-4"><div class="h-px w-full bg-gray-200 dark:bg-gray-800 my-4"></div></div>
+<!-- Profile Visibility Section -->
+<section>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-2">Profile Visibility</h2>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-gray-800 dark:text-white flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800/50 shrink-0 size-10">
+<span class="material-symbols-outlined text-2xl">visibility</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Who can see your profile</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<p class="text-gray-500 dark:text-gray-400 text-base">Private</p>
+<div class="text-gray-500 dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+<div class="px-4"><div class="h-px w-full bg-gray-200 dark:bg-gray-800 my-4"></div></div>
+<!-- Communication Preferences Section -->
+<section>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-2">Communication Preferences</h2>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-gray-800 dark:text-white flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800/50 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">mail</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Product Updates &amp; Offers</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Receive occasional emails about new features and promotions.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-2 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-gray-800 dark:text-white flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800/50 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Privacy Notifications</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">Get in-app alerts when our privacy policies change.</p>
+</div>
+</div>
+<div class="shrink-0">
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-gray-200 dark:bg-gray-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary">
+<div class="h-full w-[27px] rounded-full bg-white" style="box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 8px, rgba(0, 0, 0, 0.06) 0px 3px 1px;"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+</section>
+<div class="px-4"><div class="h-px w-full bg-gray-200 dark:bg-gray-800 my-4"></div></div>
+<!-- Data Management Section -->
+<section>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-2">Data Management</h2>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-gray-800 dark:text-white flex items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800/50 shrink-0 size-10">
+<span class="material-symbols-outlined text-2xl">download</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-normal leading-normal flex-1 truncate">Download Your Data</p>
+</div>
+<div class="shrink-0">
+<div class="text-gray-500 dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-red-500 flex items-center justify-center rounded-lg bg-red-500/10 dark:bg-red-500/20 shrink-0 size-10">
+<span class="material-symbols-outlined text-2xl">delete</span>
+</div>
+<p class="text-red-500 dark:text-red-400 text-base font-normal leading-normal flex-1 truncate">Delete Account</p>
+</div>
+<div class="shrink-0">
+<div class="text-gray-500 dark:text-gray-400 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Save Button -->
+<footer class="fixed bottom-0 left-0 right-0 p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-gray-200 dark:border-gray-800">
+<button class="w-full bg-primary text-white font-bold py-3 px-4 rounded-xl shadow-lg disabled:bg-gray-300 dark:disabled:bg-gray-700 disabled:text-gray-500" disabled="">Save Changes</button>
+</footer>
+</div>
+</body></html>
+Screen 12 - Design Syntax:
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Patent Assistant Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#135bec",
+            "background-light": "#f6f6f8",
+            "background-dark": "#111722",
+            "surface-dark": "#192233",
+            "border-dark": "#324467",
+            "text-secondary-dark": "#92a4c9",
+            "status-green": "#3ECF8E",
+            "status-amber": "#FFC107",
+            "status-red": "#F44336",
+            "cta-blue": "#135bec"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-dark pb-24">
+<div class="sticky top-0 z-10 flex items-center justify-between bg-background-dark/80 p-4 pb-2 backdrop-blur-sm">
+<div class="flex size-12 shrink-0 items-center">
+<div class="aspect-square size-10 rounded-full bg-cover bg-center bg-no-repeat" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUgxfJo1mrl4RhkhNQ4uxkcWr3oR1TftYRFNx0lQD7-tIZbDw92cc_TgzkBtdPPpKPmSLVgChd2J7KoWdS_QZ9KTRPOKi7SOdHPABf6UzEY9tuPt_JHp1o9KD6wOtgjXlD9NBEXS2__Xo-vhK6P0_33WpXzInD4jjO209euCxkTb1UfprdQTf6Muci9KxmjWAqFr-pa9bTKSAqJyGu2NP3asWEdmT1duXP_E55YSU-lxcdeze76GedIjs1LBanPUTM4igEMhajL0c");'></div>
+</div>
+<h1 class="flex-1 text-lg font-bold leading-tight tracking-[-0.015em] text-white">Dashboard</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg bg-transparent p-0 text-base font-bold leading-normal tracking-[0.015em] text-white min-w-0">
+<span class="material-symbols-outlined text-white">notifications</span>
+</button>
+</div>
+</div>
+<div class="flex gap-2 px-4 py-3">
+<label class="flex h-12 min-w-40 flex-1 flex-col">
+<div class="flex h-full w-full flex-1 items-stretch rounded-lg">
+<div class="flex items-center justify-center rounded-l-lg border-none border-r-0 bg-surface-dark pl-4 text-text-secondary-dark">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input h-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg border-l-0 border-none bg-surface-dark px-4 pl-2 text-base font-normal leading-normal text-white placeholder:text-text-secondary-dark focus:border-none focus:outline-0 focus:ring-0" placeholder="Search patents..." value=""/>
+</div>
+</label>
+<button class="flex h-12 w-12 shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-surface-dark text-text-secondary-dark">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+<div class="flex gap-2 overflow-x-auto px-4 pb-3">
+<button class="flex items-center gap-1.5 whitespace-nowrap rounded-full border border-border-dark bg-surface-dark px-3 py-1.5 text-sm text-white">
+        Status: All
+        <span class="material-symbols-outlined !text-base">expand_more</span>
+</button>
+<button class="flex items-center gap-1.5 whitespace-nowrap rounded-full border border-border-dark bg-surface-dark px-3 py-1.5 text-sm text-white">
+        Type: Patent
+        <span class="material-symbols-outlined !text-base">expand_more</span>
+</button>
+<button class="flex items-center gap-1.5 whitespace-nowrap rounded-full border border-border-dark bg-surface-dark px-3 py-1.5 text-sm text-white">
+        Date: Newest
+        <span class="material-symbols-outlined !text-base">expand_more</span>
+</button>
+</div>
+<div class="flex flex-wrap gap-4 p-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-lg border border-border-dark p-4">
+<p class="text-base font-medium leading-normal text-white">Total Patents</p>
+<p class="text-2xl font-bold leading-tight tracking-tight text-white">5</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-lg border border-border-dark p-4">
+<p class="text-base font-medium leading-normal text-white">Active Research</p>
+<p class="text-2xl font-bold leading-tight tracking-tight text-white">3</p>
+</div>
+</div>
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-surface-dark p-1">
+<label class="flex h-full grow cursor-pointer items-center justify-center overflow-hidden rounded-lg px-2 text-sm font-medium leading-normal text-text-secondary-dark has-[:checked]:bg-background-dark has-[:checked]:text-white has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)]">
+<span class="truncate">My Patents</span>
+<input checked="" class="invisible w-0" name="dashboard-filter" type="radio" value="My Patents"/>
+</label>
+<label class="flex h-full grow cursor-pointer items-center justify-center overflow-hidden rounded-lg px-2 text-sm font-medium leading-normal text-text-secondary-dark has-[:checked]:bg-background-dark has-[:checked]:text-white has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)]">
+<span class="truncate">Research</span>
+<input class="invisible w-0" name="dashboard-filter" type="radio" value="Research"/>
+</label>
+<label class="flex h-full grow cursor-pointer items-center justify-center overflow-hidden rounded-lg px-2 text-sm font-medium leading-normal text-text-secondary-dark has-[:checked]:bg-background-dark has-[:checked]:text-white has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)]">
+<span class="truncate">Ideas</span>
+<input class="invisible w-0" name="dashboard-filter" type="radio" value="Ideas"/>
+</label>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-4">
+<div class="flex flex-col items-stretch justify-start rounded-lg bg-surface-dark shadow-[0_0_4px_rgba(0,0,0,0.1)]">
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-3 p-4">
+<div class="flex items-center justify-between gap-2">
+<p class="text-lg font-bold leading-tight tracking-[-0.015em] text-white">Quantum Encryption Algorithm</p>
+<span class="rounded-full bg-status-green/20 px-3 py-1 text-xs font-medium text-status-green">Granted</span>
+</div>
+<p class="text-sm font-normal leading-normal text-text-secondary-dark">Application #12345678</p>
+<div class="h-2 w-full rounded-full bg-background-dark">
+<div class="h-2 w-full rounded-full bg-status-green"></div>
+</div>
+<div class="flex items-end justify-between gap-3">
+<p class="text-sm font-normal leading-normal text-text-secondary-dark">Filing Date: 2023-01-15</p>
+<button class="flex h-8 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-sm font-medium leading-normal text-white">
+<span class="truncate">View Details</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-stretch justify-start rounded-lg bg-surface-dark shadow-[0_0_4px_rgba(0,0,0,0.1)]">
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-3 p-4">
+<div class="flex items-center justify-between gap-2">
+<p class="text-lg font-bold leading-tight tracking-[-0.015em] text-white">AI-Powered Diagnostic Tool</p>
+<span class="rounded-full bg-status-amber/20 px-3 py-1 text-xs font-medium text-status-amber">Pending Review</span>
+</div>
+<p class="text-sm font-normal leading-normal text-text-secondary-dark">Application #98765432</p>
+<div class="h-2 w-full rounded-full bg-background-dark">
+<div class="h-2 w-3/4 rounded-full bg-status-amber"></div>
+</div>
+<div class="flex items-end justify-between gap-3">
+<p class="text-sm font-normal leading-normal text-text-secondary-dark">Filing Date: 2024-03-20</p>
+<button class="flex h-8 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-sm font-medium leading-normal text-white">
+<span class="truncate">View Details</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-stretch justify-start rounded-lg bg-surface-dark shadow-[0_0_4px_rgba(0,0,0,0.1)]">
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-3 p-4">
+<div class="flex items-center justify-between gap-2">
+<p class="text-lg font-bold leading-tight tracking-[-0.015em] text-white">Decentralized Social Network</p>
+<span class="rounded-full bg-status-red/20 px-3 py-1 text-xs font-medium text-status-red">Action Required</span>
+</div>
+<p class="text-sm font-normal leading-normal text-text-secondary-dark">Application #55588899</p>
+<div class="h-2 w-full rounded-full bg-background-dark">
+<div class="h-2 w-1/2 rounded-full bg-status-red"></div>
+</div>
+<div class="flex items-end justify-between gap-3">
+<p class="text-sm font-normal leading-normal text-text-secondary-dark">Last Updated: 2024-05-10</p>
+<button class="flex h-8 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-sm font-medium leading-normal text-white">
+<span class="truncate">Manage</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<button class="fixed bottom-24 right-6 flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-cta-blue text-white shadow-lg">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<nav class="fixed bottom-0 left-0 right-0 z-10 flex h-20 items-center justify-around border-t border-border-dark bg-background-dark/80 backdrop-blur-sm">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-secondary-dark" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="text-xs font-medium">Search</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-secondary-dark" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-xs font-medium">Updates</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-secondary-dark" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-xs font-medium">Settings</span>
+</a>
+</nav>
+</div>
+
+</body></html>
+Screen 13 - Design Syntax:
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Patent Assistant Application</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-[#111722] group/design-root overflow-x-hidden">
+<div class="flex-1 pb-32">
+<div class="sticky top-0 z-10 flex items-center bg-[#111722]/80 p-4 pb-2 backdrop-blur-sm justify-between border-b border-white/10">
+<div class="text-white flex size-12 shrink-0 items-center justify-start -ml-3">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Generated Application</h2>
+<div class="flex size-12 shrink-0 items-center justify-end">
+</div>
+</div>
+<div class="flex px-4 py-3">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-[#232f48] p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-[0.375rem] px-2 has-[:checked]:bg-[#111722] has-[:checked]:shadow-[0_1px_3px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-[#92a4c9] text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Provisional</span>
+<input checked="" class="invisible w-0" name="app_type" type="radio" value="Provisional"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-[0.375rem] px-2 has-[:checked]:bg-[#111722] has-[:checked]:shadow-[0_1px_3px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-[#92a4c9] text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Non-Provisional</span>
+<input class="invisible w-0" name="app_type" type="radio" value="Non-Provisional"/>
+</label>
+</div>
+</div>
+<p class="text-[#92a4c9] text-sm font-normal leading-normal px-4">
+            Disclaimer: This is an AI-generated draft. Please consult with a qualified patent attorney before filing.
+        </p>
+<div class="flex flex-col p-4 gap-3">
+<details class="flex flex-col rounded-lg border border-[#324467] bg-[#111722] px-[15px] group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-3">
+<div class="flex items-center gap-3">
+<p class="text-white text-sm font-medium leading-normal">Claims</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full text-[#92a4c9] hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<div class="text-white group-open:rotate-180 transition-transform">
+<span class="material-symbols-outlined text-xl">expand_more</span>
+</div>
+</div>
+</summary>
+<div class="text-[#92a4c9] text-sm font-normal leading-normal pb-3 prose prose-invert prose-sm max-w-none">
+<ol class="pl-5 list-decimal space-y-2">
+<li>A method for generating a patent application, comprising: receiving an input describing an invention; analyzing the input using an artificial intelligence model; and generating a plurality of sections for the patent application based on the analysis, wherein the sections include at least a claims section and a detailed specification section.</li>
+<li>The method of claim 1, wherein the artificial intelligence model is a large language model.</li>
+</ol>
+</div>
+</details>
+<details class="flex flex-col rounded-lg border border-[#324467] bg-[#111722] px-[15px] group" open="">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-3">
+<div class="flex items-center gap-3">
+<p class="text-white text-sm font-medium leading-normal">Detailed Specification</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full text-[#92a4c9] hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<div class="text-white group-open:rotate-180 transition-transform">
+<span class="material-symbols-outlined text-xl">expand_more</span>
+</div>
+</div>
+</summary>
+<p class="text-[#92a4c9] text-sm font-normal leading-relaxed pb-3">
+                    This is the AI-generated content for the detailed specification section. It provides a comprehensive description of the invention, its components, and how it works. The language used is precise and formal, suitable for a patent application. Users can review this text carefully and make any necessary edits by tapping the edit icon. The system is designed to streamline the patent drafting process by leveraging advanced natural language processing techniques.
+                </p>
+</details>
+<details class="flex flex-col rounded-lg border border-[#324467] bg-[#111722] px-[15px] group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-3">
+<div class="flex items-center gap-3">
+<p class="text-white text-sm font-medium leading-normal">Abstract</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full text-[#92a4c9] hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<div class="text-white group-open:rotate-180 transition-transform">
+<span class="material-symbols-outlined text-xl">expand_more</span>
+</div>
+</div>
+</summary>
+<p class="text-[#92a4c9] text-sm font-normal leading-relaxed pb-3">
+                    A system and method for automatically generating patent application documents. The system receives a high-level description of an invention from a user and utilizes a trained AI model to draft various required sections of a patent application, such as claims, specification, and abstract. The generated content is presented to the user for review and editing.
+                </p>
+</details>
+<details class="flex flex-col rounded-lg border border-[#324467] bg-[#111722] px-[15px] group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-3">
+<div class="flex items-center gap-3">
+<p class="text-white text-sm font-medium leading-normal">Background</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full text-[#92a4c9] hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<div class="text-white group-open:rotate-180 transition-transform">
+<span class="material-symbols-outlined text-xl">expand_more</span>
+</div>
+</div>
+</summary>
+<p class="text-[#92a4c9] text-sm font-normal leading-relaxed pb-3">
+                    The process of drafting a patent application is traditionally a time-consuming and expensive endeavor, requiring significant expertise from patent attorneys. There is a need for tools that can assist inventors and legal professionals in streamlining this process, reducing costs, and improving efficiency.
+                </p>
+</details>
+<details class="flex flex-col rounded-lg border border-[#324467] bg-[#111722] px-[15px] group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-3">
+<div class="flex items-center gap-3">
+<p class="text-white text-sm font-medium leading-normal">Drawings</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full text-[#92a4c9] hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<div class="text-white group-open:rotate-180 transition-transform">
+<span class="material-symbols-outlined text-xl">expand_more</span>
+</div>
+</div>
+</summary>
+<p class="text-[#92a4c9] text-sm font-normal leading-relaxed pb-3">
+                    Drawings for this application will be generated upon request. Please ensure all figures are clearly labeled and referenced within the detailed specification.
+                </p>
+</details>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 z-10 flex flex-col bg-[#111722]/80 backdrop-blur-sm border-t border-white/10">
+<div class="p-4">
+<button class="flex min-w-[84px] max-w-[480px] w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 flex-1 bg-primary text-white gap-2 pl-5 text-base font-bold leading-normal tracking-[0.015em] hover:bg-blue-600 transition-colors">
+<span class="material-symbols-outlined">download</span>
+<span class="truncate">Export Application</span>
+</button>
+</div>
+<nav class="flex h-[4.5rem] justify-around items-center">
+<a class="flex flex-col items-center gap-1 text-[#92a4c9] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#92a4c9] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">lightbulb</span>
+<span class="text-xs font-medium">New Idea</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-white" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-xs font-medium">Applications</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#92a4c9] hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</nav>
+</div>
+</div>
+
+</body></html>
+Screen 14 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Complete Purchase</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- TopAppBar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/10">
+<div class="flex size-12 shrink-0 items-center text-gray-800 dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-gray-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center -ml-12">Complete Purchase</h2>
+</div>
+<main class="flex-grow px-4 py-3 space-y-6">
+<!-- PricingCards (Order Summary) -->
+<div class="grid grid-cols-1 gap-2.5">
+<div class="flex flex-1 flex-col gap-4 rounded-xl border border-gray-200 dark:border-white/10 bg-white dark:bg-white/5 p-6">
+<div class="flex flex-col gap-1">
+<h1 class="text-gray-900 dark:text-white text-base font-bold leading-tight">Document Generation Tier</h1>
+<p class="flex items-baseline gap-1 text-gray-900 dark:text-white">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$250</span>
+<span class="text-base font-bold leading-tight">one-time</span>
+</p>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-3 text-sm font-normal leading-normal text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+                            AI-Powered Patent Draft
+                        </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+                            Prior Art Check
+                        </div>
+<div class="flex gap-3 text-sm font-normal leading-normal text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+                            Formatted for USPTO Filing
+                        </div>
+</div>
+</div>
+</div>
+<!-- SectionHeader -->
+<h3 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pt-4 pb-2">Payment Method</h3>
+<!-- SegmentedButtons -->
+<div class="flex">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-gray-200 dark:bg-white/10 p-1">
+<label class="flex h-full grow cursor-pointer items-center justify-center overflow-hidden rounded-lg px-2 text-sm font-medium leading-normal text-gray-500 dark:text-gray-400 has-[:checked]:bg-white has-[:checked]:text-gray-900 has-[:checked]:shadow-sm dark:has-[:checked]:bg-primary dark:has-[:checked]:text-white">
+<span class="truncate">Credit Card</span>
+<input checked="" class="invisible w-0" name="paymentMethod" type="radio" value="Credit Card"/>
+</label>
+<label class="flex h-full grow cursor-pointer items-center justify-center overflow-hidden rounded-lg px-2 text-sm font-medium leading-normal text-gray-500 dark:text-gray-400 has-[:checked]:bg-white has-[:checked]:text-gray-900 has-[:checked]:shadow-sm dark:has-[:checked]:bg-primary dark:has-[:checked]:text-white">
+<span class="truncate">PayPal</span>
+<input class="invisible w-0" name="paymentMethod" type="radio" value="PayPal"/>
+</label>
+</div>
+</div>
+<!-- Credit Card Form -->
+<div class="space-y-4">
+<!-- TextField: Card Number -->
+<div class="flex max-w-full flex-wrap items-end gap-4">
+<label class="flex min-w-40 flex-1 flex-col">
+<p class="pb-2 text-base font-medium leading-normal text-gray-900 dark:text-white">Card Number</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg">
+<input class="form-input h-14 min-w-0 flex-1 resize-none overflow-hidden rounded-lg rounded-r-none border-r-0 border-gray-300 bg-gray-100 p-[15px] pr-2 text-base font-normal leading-normal text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-0 focus:ring-0 dark:border-white/20 dark:bg-white/5 dark:text-white dark:placeholder:text-gray-500 dark:focus:border-primary" placeholder="0000 0000 0000 0000" value=""/>
+<div class="flex items-center justify-center rounded-r-lg border border-l-0 border-gray-300 bg-gray-100 pr-[15px] text-gray-400 dark:border-white/20 dark:bg-white/5 dark:text-gray-500">
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+</div>
+</label>
+</div>
+<!-- TextField: Cardholder Name -->
+<div class="flex max-w-full flex-wrap items-end gap-4">
+<label class="flex min-w-40 flex-1 flex-col">
+<p class="pb-2 text-base font-medium leading-normal text-gray-900 dark:text-white">Cardholder Name</p>
+<input class="form-input h-14 w-full flex-1 resize-none overflow-hidden rounded-lg border-gray-300 bg-gray-100 p-[15px] text-base font-normal leading-normal text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-0 focus:ring-0 dark:border-white/20 dark:bg-white/5 dark:text-white dark:placeholder:text-gray-500 dark:focus:border-primary" placeholder="John Doe" value=""/>
+</label>
+</div>
+<!-- Expiry and CVC fields -->
+<div class="flex w-full flex-wrap items-end gap-4">
+<!-- TextField: Expiration Date -->
+<label class="flex min-w-0 flex-1 flex-col">
+<p class="pb-2 text-base font-medium leading-normal text-gray-900 dark:text-white">Expiration</p>
+<input class="form-input h-14 w-full flex-1 resize-none overflow-hidden rounded-lg border-gray-300 bg-gray-100 p-[15px] text-base font-normal leading-normal text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-0 focus:ring-0 dark:border-white/20 dark:bg-white/5 dark:text-white dark:placeholder:text-gray-500 dark:focus:border-primary" placeholder="MM/YY" value=""/>
+</label>
+<!-- TextField: CVC -->
+<label class="flex min-w-0 flex-1 flex-col">
+<p class="pb-2 text-base font-medium leading-normal text-gray-900 dark:text-white">CVC</p>
+<div class="relative flex w-full flex-1 items-center">
+<input class="form-input h-14 w-full resize-none overflow-hidden rounded-lg border-gray-300 bg-gray-100 p-[15px] text-base font-normal leading-normal text-gray-900 placeholder:text-gray-400 focus:border-primary focus:outline-0 focus:ring-0 dark:border-white/20 dark:bg-white/5 dark:text-white dark:placeholder:text-gray-500 dark:focus:border-primary" placeholder="123" value=""/>
+<div class="absolute right-4 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-xl">help_outline</span>
+</div>
+</div>
+</label>
+</div>
+</div>
+</main>
+<!-- Footer / CTA Section -->
+<footer class="sticky bottom-0 mt-auto space-y-4 border-t border-gray-200 bg-background-light p-4 dark:border-white/10 dark:bg-background-dark">
+<div class="flex items-center justify-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>SSL Secured Payment</span>
+</div>
+<button class="flex h-14 w-full items-center justify-center rounded-xl bg-primary px-6 text-base font-bold text-white shadow-lg hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark">
+                Pay $250 &amp; Generate Documents
+            </button>
+<div class="flex justify-center gap-6 pt-2 text-center text-xs text-gray-500 dark:text-gray-400">
+<a class="hover:underline" href="#">Terms of Service</a>
+<a class="hover:underline" href="#">Privacy Policy</a>
+</div>
+</footer>
+</div>
+</body></html>
+Screen 15 - Design Syntax:
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Describe Your Invention</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#135bec",
+            "background-light": "#f6f6f8",
+            "background-dark": "#101622",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+    .material-symbols-outlined.filled {
+        font-variation-settings:
+        'FILL' 1,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden pb-20">
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/10">
+<div class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Describe Your Invention</h2>
+<div class="size-12 shrink-0"></div>
+</div>
+<div class="flex w-full flex-col items-center justify-center gap-2 pt-5 px-4">
+<p class="text-sm font-medium text-slate-500 dark:text-gray-400">Step 1 of 3</p>
+<div class="flex w-full max-w-sm flex-row items-center justify-center gap-2">
+<div class="h-1 flex-1 rounded-full bg-primary"></div>
+<div class="h-1 flex-1 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+<div class="h-1 flex-1 rounded-full bg-gray-300 dark:bg-gray-700"></div>
+</div>
+</div>
+<div class="flex flex-col px-4 pb-28 pt-4">
+<h3 class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pt-4 pb-2">The Basics</h3>
+<div class="flex flex-col gap-1">
+<div class="flex w-full flex-wrap items-end gap-4 py-3">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-slate-800 dark:text-white text-base font-medium leading-normal pb-2">Invention Title</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary h-14 placeholder:text-gray-500 dark:placeholder:text-gray-400 p-[15px] text-base font-normal leading-normal" placeholder="Enter the title of your invention" value=""/>
+</label>
+</div>
+<div class="flex w-full flex-wrap items-end gap-4 py-3">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-slate-800 dark:text-white text-base font-medium leading-normal pb-2">Technical Field</p>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary h-14 placeholder:text-gray-500 dark:placeholder:text-gray-400 p-[15px] text-base font-normal leading-normal">
+<option value="">Select the technical field</option>
+<option value="software">Software &amp; Computing</option>
+<option value="biotech">Biotechnology</option>
+<option value="mechanical">Mechanical Engineering</option>
+<option value="electronics">Electronics</option>
+</select>
+</label>
+</div>
+</div>
+<h3 class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pt-8 pb-2">The Details</h3>
+<div class="flex w-full flex-wrap items-end gap-4 py-3">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-slate-800 dark:text-white text-base font-medium leading-normal pb-2">Detailed Description</p>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-slate-800 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 focus:border-primary placeholder:text-gray-500 dark:placeholder:text-gray-400 p-[15px] text-base font-normal leading-normal" placeholder="What problem does your invention solve? How does it work? What makes it unique?" rows="6"></textarea>
+</label>
+</div>
+<h3 class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pt-8 pb-2">Visual Aids</h3>
+<div class="flex flex-col gap-4 py-3">
+<div class="flex items-center justify-center w-full">
+<label class="flex flex-col items-center justify-center w-full h-32 border-2 border-gray-300 dark:border-gray-600 border-dashed rounded-lg cursor-pointer bg-white dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-700" for="dropzone-file">
+<div class="flex flex-col items-center justify-center pt-5 pb-6">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400 text-3xl">upload_file</span>
+<p class="mb-2 text-sm text-gray-500 dark:text-gray-400"><span class="font-semibold">Click to upload</span> or drag and drop</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">SVG, PNG, JPG or PDF</p>
+</div>
+<input class="hidden" id="dropzone-file" type="file"/>
+</label>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">image</span>
+<div class="flex flex-col">
+<p class="text-sm font-medium text-slate-800 dark:text-white">invention_diagram_v1.png</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">1.2 MB</p>
+</div>
+</div>
+<button class="text-gray-500 dark:text-gray-400 hover:text-red-500 dark:hover:text-red-400">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<h3 class="text-slate-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] pt-8 pb-2">Prior Knowledge</h3>
+<div class="flex flex-col gap-4 py-3">
+<p class="text-slate-800 dark:text-white text-base font-medium leading-normal">Are you aware of any similar inventions?</p>
+<div class="flex items-center gap-6">
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="form-radio text-primary focus:ring-primary/50 bg-gray-200 dark:bg-gray-700 border-gray-300 dark:border-gray-600" name="prior-art" type="radio"/>
+<span class="text-slate-800 dark:text-white">Yes</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input checked="" class="form-radio text-primary focus:ring-primary/50 bg-gray-200 dark:bg-gray-700 border-gray-300 dark:border-gray-600" name="prior-art" type="radio"/>
+<span class="text-slate-800 dark:text-white">No</span>
+</label>
+</div>
+</div>
+</div>
+<div class="fixed bottom-20 left-0 right-0 p-4 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent z-10">
+<button class="w-full h-14 px-6 bg-primary text-white font-bold rounded-lg shadow-lg hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark disabled:bg-gray-400 dark:disabled:bg-gray-600 disabled:cursor-not-allowed">
+        Start AI Analysis
+      </button>
+</div>
+<div class="fixed bottom-0 left-0 right-0 z-20 flex h-20 items-center justify-around border-t border-gray-200 bg-background-light dark:border-gray-800 dark:bg-background-dark">
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined filled">lightbulb</span>
+<span class="text-xs font-bold">New Idea</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">folder_open</span>
+<span class="text-xs">Applications</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-gray-500 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs">Profile</span>
+</a>
+</div>
+</div>
+
+</body></html>
+Screen 16 - Design Syntax:
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create Account - AI Patent Assistant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0A3D62",
+                        "background-light": "#F7F8FA",
+                        "background-dark": "#101622",
+                        "text-light": "#1D2A3B",
+                        "text-dark": "#F7F8FA",
+                        "placeholder-light": "#6b7280",
+                        "placeholder-dark": "#9ca3af",
+                        "border-light": "#D1D5DB",
+                        "border-dark": "#4B5563",
+                        "input-bg-light": "#FFFFFF",
+                        "input-bg-dark": "#1F2937",
+                        "error": "#E74C3C",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display">
+<div class="flex flex-col justify-center min-h-screen px-4 py-12 sm:px-6 lg:px-8">
+<main class="w-full max-w-md mx-auto">
+<div class="text-center">
+<h1 class="text-3xl font-bold tracking-tight text-text-dark">Create Your Account</h1>
+<p class="mt-2 text-sm text-text-dark/70">Get started with your AI Patent Assistant.</p>
+</div>
+<div class="mt-8">
+<form action="#" class="space-y-6" method="POST">
+<div>
+<label class="block text-sm font-medium leading-6 text-text-dark" for="email">Email Address</label>
+<div class="mt-2 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-placeholder-dark">mail</span>
+<input autocomplete="email" class="block w-full rounded-lg border-0 py-3.5 pl-11 pr-4 text-text-dark bg-input-bg-dark ring-1 ring-inset ring-border-dark placeholder:text-placeholder-dark focus:ring-2 focus:ring-inset focus:ring-primary" id="email" name="email" placeholder="yourname@example.com" required="" type="email"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium leading-6 text-text-dark" for="password">Password</label>
+<div class="mt-2 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-placeholder-dark">lock</span>
+<input autocomplete="new-password" class="block w-full rounded-lg border-0 py-3.5 pl-11 pr-11 text-text-dark bg-input-bg-dark ring-1 ring-inset ring-border-dark placeholder:text-placeholder-dark focus:ring-2 focus:ring-inset focus:ring-primary" id="password" name="password" placeholder="●●●●●●●●" required="" type="password"/>
+<button class="absolute inset-y-0 right-0 flex items-center pr-3 text-placeholder-dark" type="button">
+<span class="material-symbols-outlined">visibility_off</span>
+</button>
+</div>
+<p class="mt-2 text-xs text-text-dark/70">8+ characters, 1 uppercase, 1 number.</p>
+</div>
+<div>
+<label class="block text-sm font-medium leading-6 text-text-dark" for="confirm-password">Confirm Password</label>
+<div class="mt-2 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-placeholder-dark">lock</span>
+<input autocomplete="new-password" class="block w-full rounded-lg border-0 py-3.5 pl-11 pr-4 text-text-dark bg-input-bg-dark ring-1 ring-inset ring-border-dark placeholder:text-placeholder-dark focus:ring-2 focus:ring-inset focus:ring-primary" id="confirm-password" name="confirm-password" placeholder="●●●●●●●●" required="" type="password"/>
+</div>
+<p class="mt-2 text-xs text-error">Passwords do not match.</p> 
+</div>
+<div>
+<button class="flex w-full justify-center rounded-lg bg-primary px-3 py-3.5 text-sm font-semibold leading-6 text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" type="submit">Create Account</button>
+</div>
+</form>
+<p class="mt-10 text-center text-sm text-text-dark/80">
+                    Already have an account?
+                    <a class="font-semibold leading-6 text-primary hover:text-primary/80" href="#">Sign In</a>
+</p>
+</div>
+</main>
+</div>
+
+</body></html>
+Screen 17 - Design Syntax:
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Patentability Assessment Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0A3D62",
+            "background-light": "#F5F7FA",
+            "background-dark": "#101622",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    @property --progress-value {
+      syntax: '<integer>';
+      initial-value: 0;
+      inherits: false;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-gray-200 dark:border-gray-800">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center text-gray-900 dark:text-white">Patentability Assessment</h1>
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-400">help_outline</span>
+</button>
+</header>
+<main class="flex-1 px-4 py-6 pb-24">
+<section class="text-center">
+<h2 class="text-gray-700 dark:text-gray-300 tracking-light text-xl font-semibold leading-tight">Estimated Success Probability</h2>
+<div class="relative my-8 flex items-center justify-center">
+<svg class="h-48 w-48 transform -rotate-90" viewBox="0 0 120 120">
+<circle class="stroke-gray-200 dark:stroke-gray-700" cx="60" cy="60" fill="none" r="54" stroke-width="12"></circle>
+<circle class="stroke-[#00C49A] drop-shadow-[0_4px_10px_rgba(0,196,154,0.4)]" cx="60" cy="60" fill="none" r="54" stroke-dasharray="339.292" stroke-dashoffset="74.64432" stroke-linecap="round" stroke-width="12" style="transition: stroke-dashoffset 1s ease-out;"></circle>
+</svg>
+<div class="absolute flex flex-col items-center justify-center">
+<span class="text-4xl font-extrabold text-gray-900 dark:text-white">78%</span>
+<span class="text-sm font-medium text-gray-500 dark:text-gray-400">High Confidence</span>
+</div>
+</div>
+<p class="text-gray-600 dark:text-gray-400 text-base font-normal leading-normal max-w-md mx-auto">Your idea shows a strong potential for patentability based on our initial analysis.</p>
+</section>
+<section class="mt-10">
+<div class="flex items-center justify-between pb-3">
+<h3 class="text-lg font-bold leading-tight tracking-[-0.015em] text-gray-900 dark:text-white">Key Viability Factors</h3>
+<button class="flex items-center gap-1 text-sm text-primary font-medium">
+<span class="material-symbols-outlined text-base">info</span>
+<span>Details</span>
+</button>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<div class="flex flex-col items-center gap-2 rounded-xl bg-gray-100 dark:bg-gray-800/50 p-4">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-[#00C49A]/20 text-[#00C49A]">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<p class="text-sm font-semibold text-gray-900 dark:text-white">Novelty</p>
+<span class="rounded-full bg-[#00C49A]/20 px-2.5 py-0.5 text-xs font-medium text-[#00C49A]">High</span>
+</div>
+<div class="flex flex-col items-center gap-2 rounded-xl bg-gray-100 dark:bg-gray-800/50 p-4">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-[#00C49A]/20 text-[#00C49A]">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<p class="text-sm font-semibold text-gray-900 dark:text-white">Inventiveness</p>
+<span class="rounded-full bg-[#00C49A]/20 px-2.5 py-0.5 text-xs font-medium text-[#00C49A]">High</span>
+</div>
+<div class="flex flex-col items-center gap-2 rounded-xl bg-gray-100 dark:bg-gray-800/50 p-4">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-[#FFAB00]/20 text-[#FFAB00]">
+<span class="material-symbols-outlined">factory</span>
+</div>
+<p class="text-sm font-semibold text-gray-900 dark:text-white">Applicability</p>
+<span class="rounded-full bg-[#FFAB00]/20 px-2.5 py-0.5 text-xs font-medium text-[#FFAB00]">Medium</span>
+</div>
+</div>
+</section>
+<div class="space-y-4 mt-8">
+<details class="group rounded-xl bg-gray-100 dark:bg-gray-800/50 p-4 open:ring-1 open:ring-inset open:ring-gray-200 dark:open:ring-gray-700" open="">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium text-gray-900 dark:text-white">
+            Potential Filing Outcomes
+            <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 text-gray-600 dark:text-gray-400">
+<p class="text-sm mb-4">This chart illustrates the likely scenarios for your patent application based on our analysis.</p>
+<div class="space-y-3">
+<div class="flex items-center gap-3">
+<div class="w-28 text-sm font-medium text-gray-800 dark:text-gray-200">Patent Granted</div>
+<div class="flex-1 rounded-full bg-gray-200 dark:bg-gray-700 h-5">
+<div class="h-full rounded-full bg-[#00C49A] flex items-center justify-end pr-2" style="width: 65%;">
+<span class="text-xs font-bold text-white">65%</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-28 text-sm font-medium text-gray-800 dark:text-gray-200">Office Action</div>
+<div class="flex-1 rounded-full bg-gray-200 dark:bg-gray-700 h-5">
+<div class="h-full rounded-full bg-[#FFAB00] flex items-center justify-end pr-2" style="width: 25%;">
+<span class="text-xs font-bold text-primary">25%</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-28 text-sm font-medium text-gray-800 dark:text-gray-200">Rejection</div>
+<div class="flex-1 rounded-full bg-gray-200 dark:bg-gray-700 h-5">
+<div class="h-full rounded-full bg-[#FF5252] flex items-center justify-end pr-2" style="width: 10%;">
+<span class="text-xs font-bold text-white">10%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</details>
+<details class="group rounded-xl bg-gray-100 dark:bg-gray-800/50 p-4 open:ring-1 open:ring-inset open:ring-gray-200 dark:open:ring-gray-700">
+<summary class="flex cursor-pointer list-none items-center justify-between font-medium text-gray-900 dark:text-white">
+            Initial Prior Art Findings
+            <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="mt-4 space-y-4">
+<div class="rounded-lg border border-gray-200 dark:border-gray-700 p-3">
+<div class="flex justify-between items-start">
+<h4 class="font-semibold text-gray-800 dark:text-gray-200 pr-2">US 2020/0123456 A1</h4>
+<span class="text-xs font-medium rounded-full bg-primary/20 text-primary px-2 py-0.5 whitespace-nowrap">89% Similar</span>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">System for AI-driven dynamic resource allocation in cloud computing environments.</p>
+</div>
+<div class="rounded-lg border border-gray-200 dark:border-gray-700 p-3">
+<div class="flex justify-between items-start">
+<h4 class="font-semibold text-gray-800 dark:text-gray-200 pr-2">EP 3456789 B1</h4>
+<span class="text-xs font-medium rounded-full bg-primary/20 text-primary px-2 py-0.5 whitespace-nowrap">82% Similar</span>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Method and device for predictive analysis of user behavior on a network.</p>
+</div>
+<div class="rounded-lg border border-gray-200 dark:border-gray-700 p-3">
+<div class="flex justify-between items-start">
+<h4 class="font-semibold text-gray-800 dark:text-gray-200 pr-2">WO 2019/987654 A2</h4>
+<span class="text-xs font-medium rounded-full bg-primary/20 text-primary px-2 py-0.5 whitespace-nowrap">75% Similar</span>
+</div>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Machine learning model for automated patent prior art searching.</p>
+</div>
+</div>
+</details>
+</div>
+<div class="mt-8 text-center text-xs text-gray-500 dark:text-gray-500 bg-gray-100 dark:bg-gray-800/50 rounded-lg p-3">
+<span class="font-bold">Disclaimer:</span> This is an AI-generated estimate and does not constitute legal advice. We recommend consulting with a qualified patent attorney.
+      </div>
+</main>
+<div class="sticky bottom-[72px] bg-background-light dark:bg-background-dark p-4 border-t border-gray-200 dark:border-gray-800 z-10">
+<h3 class="text-lg font-bold text-center mb-4 text-gray-900 dark:text-white">What's Next?</h3>
+<div class="flex flex-col sm:flex-row gap-3">
+<button class="flex-1 h-12 rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 font-bold text-base">Refine My Idea</button>
+<button class="flex-1 h-12 rounded-lg bg-primary text-white font-bold text-base shadow-lg shadow-primary/30">Proceed to Full Report</button>
+</div>
+</div>
+<nav class="fixed bottom-0 left-0 right-0 z-20 flex justify-around border-t border-gray-200 bg-background-light dark:border-gray-800 dark:bg-background-dark py-2">
+<a class="flex flex-col items-center justify-center gap-1 text-gray-600 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-xs font-medium">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary dark:text-primary" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-xs font-medium">New Idea</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-600 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-xs font-medium">Applications</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-gray-600 dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Profile</span>
+</a>
+</nav>
+</div>
+
+</body></html>
+Screen 18 - Design Syntax:
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Patent Assistant Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0A2A5B", // Deep Blue
+                        "secondary": "#00C49A", // Teal/Green
+                        "background-light": "#F2F4F7",
+                        "background-dark": "#101622",
+                        "text-light-primary": "#212529",
+                        "text-light-secondary": "#6C757D",
+                        "text-dark-primary": "#FFFFFF",
+                        "text-dark-secondary": "#A8B5C7",
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#1A2332",
+                        "border-light": "#E0E6F1",
+                        "border-dark": "#324467",
+                        "status-yellow": "#FFC107",
+                        "status-green": "#00C49A",
+                        "status-blue": "#135BEC",
+                        "status-red": "#DC3545",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex flex-col pb-24">
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm">
+<h1 class="text-text-light-primary dark:text-text-dark-primary text-xl font-bold leading-tight tracking-[-0.015em]">My Inventions</h1>
+<button class="flex size-10 items-center justify-center rounded-full bg-card-light dark:bg-card-dark text-text-light-primary dark:text-text-dark-primary">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+</button>
+</header>
+<section class="grid grid-cols-2 gap-4 px-4 pt-2">
+<div class="flex flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 border border-border-light dark:border-border-dark">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">Active Ideas</p>
+<p class="text-text-light-primary dark:text-text-dark-primary tracking-light text-2xl font-bold leading-tight">12</p>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 border border-border-light dark:border-border-dark">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">In Progress</p>
+<p class="text-text-light-primary dark:text-text-dark-primary tracking-light text-2xl font-bold leading-tight">3</p>
+</div>
+<div class="col-span-2 flex flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-4 border border-border-light dark:border-border-dark">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">Patents Granted</p>
+<p class="text-text-light-primary dark:text-text-dark-primary tracking-light text-2xl font-bold leading-tight">1</p>
+</div>
+</section>
+<div class="px-4 py-4">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark">
+<div class="text-text-light-secondary dark:text-text-dark-secondary flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light-primary dark:text-text-dark-primary focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-text-light-secondary placeholder:dark:text-text-dark-secondary px-2 text-base font-normal leading-normal" placeholder="Search inventions..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-3 px-4 pb-3 overflow-x-auto">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4">
+<p class="text-white text-sm font-medium leading-normal">All</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-4 pr-4 border border-border-light dark:border-border-dark">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">Idea</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-4 pr-4 border border-border-light dark:border-border-dark">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">Drafting</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-4 pr-4 border border-border-light dark:border-border-dark">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">Filed</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-4 pr-4 border border-border-light dark:border-border-dark">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium leading-normal">Granted</p>
+</button>
+</div>
+<h2 class="text-text-light-primary dark:text-text-dark-primary text-xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-4">All Inventions &amp; Applications</h2>
+<div class="flex flex-col gap-4 px-4">
+<div class="flex flex-col gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 border border-border-light dark:border-border-dark">
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold">Portable Quantum Computer</h3>
+<div class="flex items-center gap-2">
+<div class="size-2 rounded-full bg-status-yellow"></div>
+<p class="text-status-yellow text-xs font-medium uppercase tracking-wider">Prior Art Search</p>
+</div>
+</div>
+<button class="text-text-light-secondary dark:text-text-dark-secondary">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<div class="h-2 w-full rounded-full bg-background-light dark:bg-background-dark">
+<div class="h-2 rounded-full bg-secondary" style="width: 60%"></div>
+</div>
+<div class="flex justify-between">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-xs font-medium">Stage 3/5</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-xs font-medium">Updated: 2 days ago</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 border border-border-light dark:border-border-dark">
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold">Self-Watering Plant Pot</h3>
+<div class="flex items-center gap-2">
+<div class="size-2 rounded-full bg-status-green"></div>
+<p class="text-status-green text-xs font-medium uppercase tracking-wider">Granted</p>
+</div>
+</div>
+<button class="text-text-light-secondary dark:text-text-dark-secondary">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<div class="h-2 w-full rounded-full bg-background-light dark:bg-background-dark">
+<div class="h-2 rounded-full bg-secondary" style="width: 100%"></div>
+</div>
+<div class="flex justify-between">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-xs font-medium">Stage 5/5</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-xs font-medium">Filing Date: Jan 15, 2023</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 border border-border-light dark:border-border-dark">
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1">
+<h3 class="text-text-light-primary dark:text-text-dark-primary text-base font-semibold">AI-Powered Recipe Generator</h3>
+<div class="flex items-center gap-2">
+<div class="size-2 rounded-full bg-status-blue"></div>
+<p class="text-status-blue text-xs font-medium uppercase tracking-wider">Idea Stage</p>
+</div>
+</div>
+<button class="text-text-light-secondary dark:text-text-dark-secondary">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<div class="h-2 w-full rounded-full bg-background-light dark:bg-background-dark">
+<div class="h-2 rounded-full bg-secondary" style="width: 10%"></div>
+</div>
+<div class="flex justify-between">
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-xs font-medium">Stage 1/5</p>
+<p class="text-text-light-secondary dark:text-text-dark-secondary text-xs font-medium">Created: 8 days ago</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-24 right-4 z-20">
+<button class="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-lg">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<nav class="fixed bottom-0 left-0 right-0 z-10 flex h-20 items-center justify-around border-t border-border-light dark:border-border-dark bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-sm">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined !text-3xl" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="text-xs font-semibold">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-light-secondary dark:text-text-dark-secondary" href="#">
+<span class="material-symbols-outlined !text-3xl">lightbulb</span>
+<span class="text-xs font-semibold">New Idea</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-light-secondary dark:text-text-dark-secondary" href="#">
+<span class="material-symbols-outlined !text-3xl">assignment</span>
+<span class="text-xs font-semibold">Applications</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-text-light-secondary dark:text-text-dark-secondary" href="#">
+<span class="material-symbols-outlined !text-3xl">person</span>
+<span class="text-xs font-semibold">Profile</span>
+</a>
+</nav>
+</div>
+
+</body></html>
+Screen 19 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Complete Your Purchase</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0A4D8C",
+                        "background-light": "#F7F8FA",
+                        "background-dark": "#101622",
+                        "light-text": "#212529",
+                        "dark-text": "#F7F8FA",
+                        "light-secondary-text": "#6c757d",
+                        "dark-secondary-text": "#92a4c9",
+                        "light-border": "#dee2e6",
+                        "dark-border": "#324467",
+                        "light-card": "#ffffff",
+                        "dark-card": "#192233",
+                        "light-input-bg": "#ffffff",
+                        "dark-input-bg": "#192233",
+                        "light-segmented-bg": "#e9ecef",
+                        "dark-segmented-bg": "#232f48",
+                        "light-segmented-active-bg": "#ffffff",
+                        "dark-segmented-active-bg": "#101622",
+                        "success": "#28A745",
+                        "danger": "#DC3545",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-light-text dark:text-dark-text">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="flex items-center p-4 pb-2 justify-between sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<button aria-label="Close" class="flex size-10 items-center justify-center rounded-full transition-colors hover:bg-black/10 dark:hover:bg-white/10">
+<span class="material-symbols-outlined text-light-text dark:text-dark-text">close</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">Complete Your Purchase</h1>
+<div class="size-10 shrink-0"></div> <!-- Spacer -->
+</header>
+<main class="flex-1 px-4 py-6">
+<div class="mx-auto max-w-lg space-y-6">
+<!-- Order Summary Card -->
+<div class="flex flex-col gap-4 rounded-xl border border-light-border dark:border-dark-border bg-light-card dark:bg-dark-card p-6">
+<div class="flex flex-col gap-1">
+<h2 class="text-base font-bold leading-tight">Premium Analysis</h2>
+<p class="flex items-baseline gap-1.5">
+<span class="text-4xl font-black leading-tight tracking-[-0.033em]">$49.99</span>
+<span class="text-sm font-semibold text-light-secondary-text dark:text-dark-secondary-text">one-time payment</span>
+</p>
+</div>
+<div class="flex flex-col gap-3 pt-2">
+<div class="text-[13px] font-medium leading-normal flex gap-3 items-center">
+<span class="material-symbols-outlined text-success text-lg">check_circle</span>
+                            In-depth prior art search
+                        </div>
+<div class="text-[13px] font-medium leading-normal flex gap-3 items-center">
+<span class="material-symbols-outlined text-success text-lg">check_circle</span>
+                            Patentability score
+                        </div>
+<div class="text-[13px] font-medium leading-normal flex gap-3 items-center">
+<span class="material-symbols-outlined text-success text-lg">check_circle</span>
+                            Claim strength analysis
+                        </div>
+<div class="text-[13px] font-medium leading-normal flex gap-3 items-center">
+<span class="material-symbols-outlined text-success text-lg">check_circle</span>
+                            Detailed market report
+                        </div>
+</div>
+</div>
+<!-- Payment Method -->
+<div class="space-y-4">
+<h3 class="text-base font-semibold leading-normal">Select Payment Method</h3>
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-light-segmented-bg dark:bg-dark-segmented-bg p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-light-segmented-active-bg dark:has-[:checked]:bg-dark-segmented-active-bg has-[:checked]:shadow-sm has-[:checked]:text-light-text dark:has-[:checked]:text-dark-text text-light-secondary-text dark:text-dark-secondary-text text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Credit Card</span>
+<input checked="" class="invisible w-0" name="payment_method" type="radio" value="Credit Card"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-light-segmented-active-bg dark:has-[:checked]:bg-dark-segmented-active-bg has-[:checked]:shadow-sm has-[:checked]:text-light-text dark:has-[:checked]:text-dark-text text-light-secondary-text dark:text-dark-secondary-text text-sm font-medium leading-normal transition-colors">
+<span class="truncate">PayPal</span>
+<input class="invisible w-0" name="payment_method" type="radio" value="PayPal"/>
+</label>
+</div>
+</div>
+<!-- Credit Card Form -->
+<div class="space-y-4">
+<label class="flex flex-col">
+<p class="text-sm font-medium leading-normal pb-2">Card Number</p>
+<div class="relative">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-light-text dark:text-dark-text focus:outline-none focus:ring-2 focus:ring-primary/50 border border-light-border dark:border-dark-border bg-light-input-bg dark:bg-dark-input-bg h-12 placeholder:text-light-secondary-text dark:placeholder:text-dark-secondary-text px-4 pr-12 text-base font-normal leading-normal" placeholder="0000 0000 0000 0000" type="text" value=""/>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3">
+<span class="material-symbols-outlined text-light-secondary-text dark:text-dark-secondary-text">credit_card</span>
+</div>
+</div>
+</label>
+<label class="flex flex-col">
+<p class="text-sm font-medium leading-normal pb-2">Cardholder Name</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-light-text dark:text-dark-text focus:outline-none focus:ring-2 focus:ring-primary/50 border border-light-border dark:border-dark-border bg-light-input-bg dark:bg-dark-input-bg h-12 placeholder:text-light-secondary-text dark:placeholder:text-dark-secondary-text p-3 text-base font-normal leading-normal" placeholder="John Doe" type="text" value=""/>
+</label>
+<div class="grid grid-cols-2 gap-4">
+<label class="flex flex-col">
+<p class="text-sm font-medium leading-normal pb-2">Expiration Date</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-light-text dark:text-dark-text focus:outline-none focus:ring-2 focus:ring-primary/50 border border-light-border dark:border-dark-border bg-light-input-bg dark:bg-dark-input-bg h-12 placeholder:text-light-secondary-text dark:placeholder:text-dark-secondary-text p-3 text-base font-normal leading-normal" placeholder="MM / YY" type="text" value=""/>
+</label>
+<label class="flex flex-col">
+<p class="text-sm font-medium leading-normal pb-2 flex items-center gap-1.5">
+                                CVC / CVV
+                                <span class="material-symbols-outlined text-sm text-light-secondary-text dark:text-dark-secondary-text cursor-help" title="The 3-4 digit code on the back of your card.">help</span>
+</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-light-text dark:text-dark-text focus:outline-none focus:ring-2 focus:ring-primary/50 border border-light-border dark:border-dark-border bg-light-input-bg dark:bg-dark-input-bg h-12 placeholder:text-light-secondary-text dark:placeholder:text-dark-secondary-text p-3 text-base font-normal leading-normal" placeholder="123" type="text" value=""/>
+</label>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<input class="h-4 w-4 rounded border-light-border dark:border-dark-border bg-light-input-bg dark:bg-dark-input-bg text-primary focus:ring-primary/50" id="save-card" type="checkbox"/>
+<label class="text-sm font-medium text-light-secondary-text dark:text-dark-secondary-text" for="save-card">Save card for future purchases</label>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom CTA Bar -->
+<footer class="sticky bottom-0 mt-auto bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4 border-t border-light-border dark:border-dark-border">
+<div class="mx-auto max-w-lg space-y-4">
+<div class="flex items-center justify-between text-base font-bold">
+<span>Total</span>
+<span>$49.99</span>
+</div>
+<button class="flex h-12 w-full items-center justify-center rounded-xl bg-primary px-6 text-base font-bold text-white shadow-lg transition-colors hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark">
+                    Pay $49.99
+                </button>
+<div class="flex justify-center items-center gap-2 text-xs text-light-secondary-text dark:text-dark-secondary-text">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span>Secure payment powered by Stripe</span>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
+Screen 20 - Design Syntax:
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Patent Assistant - Sign In / Create Account</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col items-center justify-center p-4" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="w-full max-w-md rounded-xl bg-white dark:bg-[#111722] p-6 sm:p-8">
+<div class="flex flex-col items-center">
+<svg class="h-10 w-10 text-primary" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-2h2v2h-2zm4.71-6.12c-.22.3-.46.56-.71.78-.5.44-1.01.83-1.01 1.64v.2h-2v-.2c0-1.1.45-2.09 1.17-2.83.25-.26.5-.51.7-.75.4-.48.64-1.05.64-1.67 0-1.38-1.12-2.5-2.5-2.5S8.5 7.12 8.5 8.5h-2c0-2.48 2.02-4.5 4.5-4.5s4.5 2.02 4.5 4.5c0 .88-.36 1.68-.99 2.38z"></path>
+</svg>
+<h1 class="text-gray-900 dark:text-white tracking-tight text-2xl font-bold leading-tight text-center pb-1 pt-4">AI Patent Assistant</h1>
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal pb-6 text-center">Secure Your Innovation</p>
+</div>
+<div class="flex px-0 py-3">
+<div class="flex h-12 flex-1 items-center justify-center rounded-lg bg-gray-100 dark:bg-[#232f48] p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_1px_3px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-gray-500 dark:text-[#92a4c9] text-sm font-medium leading-normal transition-colors duration-200">
+<span class="truncate">Sign In</span>
+<input checked="" class="invisible w-0" name="auth-toggle" type="radio" value="Sign In"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-2 has-[:checked]:bg-primary has-[:checked]:shadow-[0_1px_3px_rgba(0,0,0,0.1)] has-[:checked]:text-white text-gray-500 dark:text-[#92a4c9] text-sm font-medium leading-normal transition-colors duration-200">
+<span class="truncate">Create Account</span>
+<input class="invisible w-0" name="auth-toggle" type="radio" value="Create Account"/>
+</label>
+</div>
+</div>
+<form class="space-y-4">
+<div class="flex max-w-full flex-wrap items-end gap-4 px-0 py-2">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-gray-800 dark:text-white text-sm font-medium leading-normal pb-2">Email</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-[#324467] bg-gray-50 dark:bg-[#192233] focus:border-primary dark:focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-[#92a4c9] p-[15px] text-sm font-normal leading-normal" placeholder="Enter your email" value=""/>
+</label>
+</div>
+<div class="flex max-w-full flex-wrap items-end gap-4 px-0 py-2">
+<label class="flex flex-col min-w-40 flex-1">
+<p class="text-gray-800 dark:text-white text-sm font-medium leading-normal pb-2">Password</p>
+<div class="flex w-full flex-1 items-stretch">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-l-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-[#324467] bg-gray-50 dark:bg-[#192233] focus:border-primary dark:focus:border-primary h-12 placeholder:text-gray-400 dark:placeholder:text-[#92a4c9] p-[15px] border-r-0 pr-2 text-sm font-normal leading-normal" placeholder="Enter your password" type="password" value=""/>
+<div class="text-gray-500 dark:text-[#92a4c9] flex border border-gray-300 dark:border-[#324467] bg-gray-50 dark:bg-[#192233] items-center justify-center px-3 rounded-r-lg border-l-0">
+<span class="material-symbols-outlined cursor-pointer" style="font-size: 20px;">visibility</span>
+</div>
+</div>
+</label>
+</div>
+<div class="text-right">
+<a class="text-sm font-medium text-primary hover:underline" href="#">Forgot Password?</a>
+</div>
+<button class="flex h-12 w-full items-center justify-center rounded-lg bg-primary px-6 text-base font-semibold text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors duration-200" type="submit">
+                    Sign In
+                </button>
+<p class="text-xs text-gray-500 dark:text-gray-400 text-center pt-2">By signing up, you agree to our <a class="font-medium text-primary hover:underline" href="#">Terms of Service</a> and <a class="font-medium text-primary hover:underline" href="#">Privacy Policy</a>.</p>
+</form>
+<div class="relative flex items-center py-5">
+<div class="flex-grow border-t border-gray-200 dark:border-gray-700"></div>
+<span class="flex-shrink mx-4 text-sm text-gray-500 dark:text-gray-400">Or continue with</span>
+<div class="flex-grow border-t border-gray-200 dark:border-gray-700"></div>
+</div>
+<div class="flex flex-col space-y-3 sm:flex-row sm:space-y-0 sm:space-x-3">
+<button class="flex h-11 flex-1 items-center justify-center gap-x-2.5 rounded-lg border border-gray-300 dark:border-[#324467] bg-white dark:bg-[#192233] px-5 py-2.5 text-sm font-medium text-gray-700 dark:text-white hover:bg-gray-50 dark:hover:bg-[#232f48] transition-colors duration-200">
+<img alt="Google logo" class="h-5 w-5" data-alt="Google logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe8Rj-ScQartDEy_Z1Ggrc-U_aJNSWhN5dW_aPr4v6DeyNZmu5Q2jIYJe4yjAMx3aJfqenewi7xkdRljRw3c41lmPgwMwBWCeXAz5bZoaF0kpCBQXP2u6cgbtajN2LaJNeEmi0R82gh1PitPVOTkfnlyZpQSrdC26IO1KSnK9o3WUEOchQH9OqUXRe14rXUp5FNbsZq-SkW-rt1NLwq7Bs2NC7-2P2XRfo3h-GbLD37l8IPUFAAUnUi8f_Tm83ptJrOFAN_oRBhyE"/>
+<span>Google</span>
+</button>
+<button class="flex h-11 flex-1 items-center justify-center gap-x-2.5 rounded-lg border border-gray-300 dark:border-[#324467] bg-white dark:bg-[#192233] px-5 py-2.5 text-sm font-medium text-gray-700 dark:text-white hover:bg-gray-50 dark:hover:bg-[#232f48] transition-colors duration-200">
+<img alt="Apple logo" class="h-5 w-5 dark:invert" data-alt="Apple logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSuf--C1eNKhwCGqv0zCShNgid8PwQxxfctMUI9YqvVk7vxoUGrHdB0VNEmRXNJYk2FK6Y8mvl6pDzcVLxF69XjXt0ZeyxoaNjQrBu-zQrpzajgUP9X6g36QiVg9kvlx_2esFtWsO0A3LV0jxYQQrq5goKVySjEPq_lqFisO4sv33Kz4pXHEWf0NXEo0U8Qt1h9HfJlwv_r6QRtJ_JNxNr4mWa8RUXm7JsllocmMYxsTmPAkZGdvwy2xMx-QhPrd2VQ2COChH-c1U"/>
+<span>Apple</span>
+</button>
+<button class="flex h-11 flex-1 items-center justify-center gap-x-2.5 rounded-lg border border-gray-300 dark:border-[#324467] bg-white dark:bg-[#192233] px-5 py-2.5 text-sm font-medium text-gray-700 dark:text-white hover:bg-gray-50 dark:hover:bg-[#232f48] transition-colors duration-200">
+<img alt="LinkedIn logo" class="h-5 w-5" data-alt="LinkedIn logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlCc2RKi8W4z7c63MYXsr97b8SyZ7NrXt1cKt7BpidHX4LVNAu2PP2umvCFL-dbGg_eL3ZJ9Q6kr7Opxj4E8hCv9QMNnfqbJ7W24jCD9rkfcnrsHdwtkJOO2JHgv2ZuVWS9xKSsFNzbMLZ4Ugo067vtH1ZkKfN-Jd4cR-Hz3oE7viLMOozy9k8DthCLSMPewCLgFegEHG17ujuAuDeQ2puzw85JZ9Qa_2VwKzD87Q197RnTVn6SJH30b_yrAQf0ig9SbPNC7zED7M"/>
+<span>LinkedIn</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>
